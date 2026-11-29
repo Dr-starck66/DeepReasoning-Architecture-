@@ -1,6 +1,6 @@
 {
   "schema": "universal-skill-intelligence/public-repos-v1",
-  "timestamp": "2026-11-22T15:36:47.442Z",
+  "timestamp": "2026-11-29T16:28:21.723Z",
   "owner": "Dr-starck66",
   "privacy": "Only already public GitHub repositories. No private repo access or repository secrets.",
   "status": "PASS",
@@ -40,7 +40,7 @@
           "name": "wayback-site-recovery",
           "url": "https://skills.sh/nazroll/wayback-site-recovery/wayback-site-recovery",
           "status": "UNVERIFIED",
-          "score": 19
+          "score": 21
         },
         {
           "name": "restore-website",
@@ -554,7 +554,7 @@
           "name": "wayback-site-recovery",
           "url": "https://skills.sh/nazroll/wayback-site-recovery/wayback-site-recovery",
           "status": "UNVERIFIED",
-          "score": 19
+          "score": 21
         },
         {
           "name": "restore-website",
