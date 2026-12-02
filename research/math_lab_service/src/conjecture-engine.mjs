@@ -126,11 +126,20 @@ function independentAudit(reports){
   }
   return true;
 }
-export function discoverCycle(day,{seenIds=[],round=0}={}){
+export function discoverCycle(day,{seenIds=[],round=0,observability=false}={}){
   if(!Number.isInteger(round)||round<0||round>100)throw new RangeError('Invalid round');
   if(!/^20\d\d-\d\d-\d\d$/.test(day)||new Date(day+'T00:00:00Z').toISOString().slice(0,10)!==day)throw new RangeError('Invalid day');
   const seen=new Set(seenIds),rnd=random(hashSeed(['astra-research',day,round]));
   const results=[integerCandidate(rnd,seen),algebraCandidate(rnd,seen),graphCandidate(rnd,seen)];
+  if(observability){
+    const models=[{"domain":"electrical_model","A":[[1,1,0],[0,0,1]],"c":[1,1,1]},{"domain":"hydraulic_model","A":[[1,0,1],[0,1,1]],"c":[1,-1,0]},{"domain":"chemical_model","A":[[1,1,0],[1,0,1]],"c":[2,1,1]}];
+    for(const {domain,A,c} of models){
+      for(const target of [c,[1,0,0]]){
+        const id=sha(['observability',domain,A,target]);
+        if(!seen.has(id))results.push({id,domain,statement:'Target recoverability from linear measurements in a synthetic model',...discoverObservability(A,target)});
+      }
+    }
+  }
   independentAudit(results);
   return {version:'0.5.0',date:day,round,research_method:'open-grammar generate → exact oracles → certifiable proof/counterexample → persistence',
     candidates:results, candidate_ids:results.map(r=>r.id).filter(Boolean),
@@ -139,4 +148,25 @@ export function discoverCycle(day,{seenIds=[],round=0}={}){
       disproved:results.filter(r=>r.status==='DISPROVED').length,unverified:results.filter(r=>r.status==='UNVERIFIED').length},
     scope:'Program synthesis over constrained grammars; no original theorem or Clay prize asserted',
     originality:'UNVERIFIED',prize_solutions:0, persisted:false};
+}
+
+/** Exact certificates for bounded search of linear observability; synthetic models only. */
+export function discoverObservability(A,c) {
+  if(!Array.isArray(A)||A.length<1||A.length>3||!Array.isArray(c)||c.length<1||c.length>4||
+    !A.every(r=>Array.isArray(r)&&r.length===c.length&&r.every(v=>Number.isInteger(v)&&Math.abs(v)<=10))||
+    !c.every(v=>Number.isInteger(v)&&Math.abs(v)<=10))throw new RangeError('Invalid bounded integer model');
+  const dot=(a,b)=>a.reduce((s,v,i)=>s+v*b[i],0);
+  function* vectors(n,lo,hi,p=[]){if(n===0){yield p;return;}for(let v=lo;v<=hi;v++)yield* vectors(n-1,lo,hi,[...p,v]);}
+  for(const w of vectors(A.length,-3,3)){
+    if(c.every((v,j)=>v===A.reduce((s,r,i)=>s+w[i]*r[j],0)))
+      return {status:'PROVED_ELEMENTARY',proof:{kind:'UNIVERSAL_EXACT',method:'c = A^T w implies c^T x = w^T A x for every real state',weights:w},model:{A,c},novelty:'UNVERIFIED',prize_eligible:false};
+  }
+  const seen=new Map();
+  for(const x of vectors(c.length,0,3)){
+    const y=A.map(r=>dot(r,x)),t=dot(c,x),key=y.join(',');
+    const old=seen.get(key);
+    if(old&&old.t!==t)return {status:'DISPROVED',proof:{kind:'FINITE_COUNTEREXAMPLE',method:'identical measurements, distinct target values'},counterexample:{x1:old.x,x2:x,y,t1:old.t,t2:t},model:{A,c},novelty:'UNVERIFIED',prize_eligible:false};
+    if(!old)seen.set(key,{x,t});
+  }
+  return {status:'UNVERIFIED',proof:{kind:'FINITE_ONLY',method:'bounded certificate search exhausted; no general inference'},model:{A,c},novelty:'UNVERIFIED',prize_eligible:false};
 }
