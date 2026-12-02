@@ -1,0 +1,737 @@
+{
+  "source_blobs": {
+    "profile": "2e6d48cf40bf129168f9e5fca316279be8d00c47",
+    "TS1": "f535430295d7b2e9614da967ff9a0adfcd47dd7b",
+    "TS2": "6b88316415e31dfd60d51b2d57795b1645b10e66",
+    "TS3": "0637af7ad24a46794fd682ea1181d983f6e86255",
+    "TS4": "ff84977e644e19c96d6dff6f189f9fa7ec146fd5"
+  },
+  "execution": "actual JavaScript using connector data; Node CLI not executed",
+  "limitations": "Retrospective on previously examined corpus; grouped split permits prior observed covariates from other folds; chronological split stronger. Profile labels describe changed experimental settings, not onset of real failure. Threshold calibrated with training-only contiguous windows. Original HOPE runtime not invoked.",
+  "grouped": {
+    "groups": 194,
+    "cycles": 2205,
+    "target": "TS4 cycle mean",
+    "inputs": [
+      "TS1",
+      "TS2",
+      "TS3"
+    ],
+    "folds": [
+      {
+        "fold": 0,
+        "train": 1284,
+        "validation": 675,
+        "test": 246,
+        "methods": {
+          "mean": {
+            "n": 246,
+            "mae": 7.68451574612282,
+            "rmse": 8.665210912600553
+          },
+          "linear": {
+            "n": 246,
+            "mae": 0.19898828689290685,
+            "rmse": 0.2222555810370019,
+            "lambda": 0.01,
+            "val_rmse": 0.3139820452410699
+          },
+          "quadratic": {
+            "n": 246,
+            "mae": 0.08483660156662684,
+            "rmse": 0.11026097206717644,
+            "lambda": 0.01,
+            "val_rmse": 0.21883219864314749
+          },
+          "adaptive": {
+            "n": 246,
+            "mae": 0.13398222084388814,
+            "rmse": 0.1717666834850848
+          },
+          "validation_best": {
+            "n": 246,
+            "mae": 0.08483660156662684,
+            "rmse": 0.11026097206717644
+          },
+          "regime": {
+            "n": 246,
+            "mae": 0.09084909055302444,
+            "rmse": 0.12266610060128014
+          }
+        },
+        "choices": {
+          "linear": 81,
+          "quadratic": 165,
+          "ood": 1
+        },
+        "validation_best": "quadratic",
+        "target_leakage_control": "PASS",
+        "regime": {
+          "conditional": {
+            "stable": {
+              "selected": "quadratic",
+              "n": 612,
+              "blocks": 34,
+              "errors": {
+                "linear": 0.31338242704290364,
+                "quadratic": 0.1961228180588625
+              }
+            },
+            "rupture": {
+              "selected": "linear",
+              "n": 63,
+              "blocks": 9,
+              "errors": {
+                "linear": 0.31974839564881613,
+                "quadratic": 0.37340173182641573
+              }
+            }
+          },
+          "thresholds": {
+            "level": 0.7748579894288598,
+            "relational": 2.8525858525587013
+          },
+          "scale": [
+            0.3951175624138029,
+            0.08373457995587105,
+            0.09963218398730252
+          ],
+          "choices": {
+            "linear": 24,
+            "quadratic": 222
+          }
+        },
+        "detectors": {
+          "level": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 126,
+            "tn": 115
+          },
+          "relational": {
+            "tp": 13,
+            "fp": 11,
+            "fn": 113,
+            "tn": 109
+          }
+        },
+        "regime_target_control": "PASS"
+      },
+      {
+        "fold": 1,
+        "train": 1192,
+        "validation": 338,
+        "test": 675,
+        "methods": {
+          "mean": {
+            "n": 675,
+            "mae": 6.657775110116825,
+            "rmse": 8.380873575545822
+          },
+          "linear": {
+            "n": 675,
+            "mae": 0.24079683092707455,
+            "rmse": 0.3156392566964229,
+            "lambda": 0.01,
+            "val_rmse": 0.20073725676566095
+          },
+          "quadratic": {
+            "n": 675,
+            "mae": 0.134580446194403,
+            "rmse": 0.22627177627055542,
+            "lambda": 0.01,
+            "val_rmse": 0.09624492539665952
+          },
+          "adaptive": {
+            "n": 675,
+            "mae": 0.1352509883398072,
+            "rmse": 0.22664812707313006
+          },
+          "validation_best": {
+            "n": 675,
+            "mae": 0.134580446194403,
+            "rmse": 0.22627177627055542
+          },
+          "regime": {
+            "n": 675,
+            "mae": 0.134580446194403,
+            "rmse": 0.22627177627055542
+          }
+        },
+        "choices": {
+          "linear": 7,
+          "quadratic": 668,
+          "ood": 7
+        },
+        "validation_best": "quadratic",
+        "target_leakage_control": "PASS",
+        "regime": {
+          "conditional": {
+            "stable": {
+              "selected": "quadratic",
+              "n": 312,
+              "blocks": 40,
+              "errors": {
+                "linear": 0.19868828987456247,
+                "quadratic": 0.08910636591600446
+              }
+            },
+            "rupture": {
+              "selected": "quadratic",
+              "n": 26,
+              "blocks": 6,
+              "errors": {
+                "linear": 0.22386684189513095,
+                "quadratic": 0.15855844436304423
+              }
+            }
+          },
+          "thresholds": {
+            "level": 0.9922386644932567,
+            "relational": 2.460241130237006
+          },
+          "scale": [
+            0.4185384170773906,
+            0.09154323324897132,
+            0.10898685844639741
+          ],
+          "choices": {
+            "linear": 0,
+            "quadratic": 675
+          }
+        },
+        "detectors": {
+          "level": {
+            "tp": 6,
+            "fp": 45,
+            "fn": 144,
+            "tn": 480
+          },
+          "relational": {
+            "tp": 29,
+            "fp": 36,
+            "fn": 121,
+            "tn": 489
+          }
+        },
+        "regime_target_control": "PASS"
+      },
+      {
+        "fold": 2,
+        "train": 1550,
+        "validation": 317,
+        "test": 338,
+        "methods": {
+          "mean": {
+            "n": 338,
+            "mae": 6.901136796462426,
+            "rmse": 8.382297629804041
+          },
+          "linear": {
+            "n": 338,
+            "mae": 0.16718084619452672,
+            "rmse": 0.18989746908043845,
+            "lambda": 0.01,
+            "val_rmse": 0.2293842028926287
+          },
+          "quadratic": {
+            "n": 338,
+            "mae": 0.08097217053248602,
+            "rmse": 0.10043984983891711,
+            "lambda": 1,
+            "val_rmse": 0.1420456693149793
+          },
+          "adaptive": {
+            "n": 338,
+            "mae": 0.08225483018472964,
+            "rmse": 0.10166882642706408
+          },
+          "validation_best": {
+            "n": 338,
+            "mae": 0.08097217053248602,
+            "rmse": 0.10043984983891711
+          },
+          "regime": {
+            "n": 338,
+            "mae": 0.08125443424501899,
+            "rmse": 0.10641290858831706
+          }
+        },
+        "choices": {
+          "linear": 10,
+          "quadratic": 328,
+          "ood": 10
+        },
+        "validation_best": "quadratic",
+        "target_leakage_control": "PASS",
+        "regime": {
+          "conditional": {
+            "stable": {
+              "selected": "quadratic",
+              "n": 292,
+              "blocks": 38,
+              "errors": {
+                "linear": 0.23229804532600637,
+                "quadratic": 0.13688170670486005
+              }
+            },
+            "rupture": {
+              "selected": "linear",
+              "n": 25,
+              "blocks": 6,
+              "errors": {
+                "linear": 0.19210509314882268,
+                "quadratic": 0.19235514052547736
+              }
+            }
+          },
+          "thresholds": {
+            "level": 1.6196866955730438,
+            "relational": 3.22143682569337
+          },
+          "scale": [
+            0.5061548165228148,
+            0.09554152536421602,
+            0.08283735340554425
+          ],
+          "choices": {
+            "linear": 22,
+            "quadratic": 316
+          }
+        },
+        "detectors": {
+          "level": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 173,
+            "tn": 165
+          },
+          "relational": {
+            "tp": 14,
+            "fp": 8,
+            "fn": 159,
+            "tn": 157
+          }
+        },
+        "regime_target_control": "PASS"
+      },
+      {
+        "fold": 3,
+        "train": 1259,
+        "validation": 629,
+        "test": 317,
+        "methods": {
+          "mean": {
+            "n": 317,
+            "mae": 7.339191007125131,
+            "rmse": 8.600897691335994
+          },
+          "linear": {
+            "n": 317,
+            "mae": 0.20964817868843122,
+            "rmse": 0.26778863850040674,
+            "lambda": 0.01,
+            "val_rmse": 0.32087503974046544
+          },
+          "quadratic": {
+            "n": 317,
+            "mae": 0.12210415678549821,
+            "rmse": 0.1651739299881045,
+            "lambda": 0.01,
+            "val_rmse": 0.18884239808530717
+          },
+          "adaptive": {
+            "n": 317,
+            "mae": 0.12953172824449094,
+            "rmse": 0.16927445798749802
+          },
+          "validation_best": {
+            "n": 317,
+            "mae": 0.12210415678549821,
+            "rmse": 0.1651739299881045
+          },
+          "regime": {
+            "n": 317,
+            "mae": 0.12210415678549821,
+            "rmse": 0.1651739299881045
+          }
+        },
+        "choices": {
+          "linear": 40,
+          "quadratic": 277,
+          "ood": 0
+        },
+        "validation_best": "quadratic",
+        "target_leakage_control": "PASS",
+        "regime": {
+          "conditional": {
+            "stable": {
+              "selected": "quadratic",
+              "n": 607,
+              "blocks": 51,
+              "errors": {
+                "linear": 0.29065427142940425,
+                "quadratic": 0.14418962648874759
+              }
+            },
+            "rupture": {
+              "selected": "quadratic",
+              "n": 13,
+              "blocks": 6,
+              "errors": {
+                "linear": 0.2575675425844994,
+                "quadratic": 0.17091001119343893
+              }
+            }
+          },
+          "thresholds": {
+            "level": 1.1385757539935955,
+            "relational": 3.216875064401357
+          },
+          "scale": [
+            0.4238297017388754,
+            0.1142209526632277,
+            0.10797646853960773
+          ],
+          "choices": {
+            "linear": 0,
+            "quadratic": 317
+          }
+        },
+        "detectors": {
+          "level": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 162,
+            "tn": 155
+          },
+          "relational": {
+            "tp": 10,
+            "fp": 4,
+            "fn": 152,
+            "tn": 151
+          }
+        },
+        "regime_target_control": "PASS"
+      },
+      {
+        "fold": 4,
+        "train": 1330,
+        "validation": 246,
+        "test": 629,
+        "methods": {
+          "mean": {
+            "n": 629,
+            "mae": 7.575046327503954,
+            "rmse": 8.581959477354506
+          },
+          "linear": {
+            "n": 629,
+            "mae": 0.22545733517424588,
+            "rmse": 0.28956966826405955,
+            "lambda": 0.01,
+            "val_rmse": 0.21184633411533307
+          },
+          "quadratic": {
+            "n": 629,
+            "mae": 0.142943547328533,
+            "rmse": 0.37639101453376367,
+            "lambda": 0.0001,
+            "val_rmse": 0.10102892459152002
+          },
+          "adaptive": {
+            "n": 629,
+            "mae": 0.14102871543134884,
+            "rmse": 0.3755446145954564
+          },
+          "validation_best": {
+            "n": 629,
+            "mae": 0.142943547328533,
+            "rmse": 0.37639101453376367
+          },
+          "regime": {
+            "n": 629,
+            "mae": 0.142943547328533,
+            "rmse": 0.37639101453376367
+          }
+        },
+        "choices": {
+          "linear": 19,
+          "quadratic": 610,
+          "ood": 19
+        },
+        "validation_best": "quadratic",
+        "target_leakage_control": "PASS",
+        "regime": {
+          "conditional": {
+            "stable": {
+              "selected": "quadratic",
+              "n": 223,
+              "blocks": 30,
+              "errors": {
+                "linear": 0.213410068811887,
+                "quadratic": 0.095019351315203
+              }
+            },
+            "rupture": {
+              "selected": "quadratic",
+              "n": 23,
+              "blocks": 4,
+              "errors": {
+                "linear": 0.19603921818575354,
+                "quadratic": 0.14707119362678422
+              }
+            }
+          },
+          "thresholds": {
+            "level": 1.0159606080049612,
+            "relational": 2.773697550710478
+          },
+          "scale": [
+            0.40091011962434553,
+            0.10833418945058138,
+            0.10755048257002611
+          ],
+          "choices": {
+            "linear": 0,
+            "quadratic": 629
+          }
+        },
+        "detectors": {
+          "level": {
+            "tp": 0,
+            "fp": 35,
+            "fn": 210,
+            "tn": 375
+          },
+          "relational": {
+            "tp": 12,
+            "fp": 8,
+            "fn": 198,
+            "tn": 402
+          }
+        },
+        "regime_target_control": "PASS"
+      }
+    ],
+    "methods": {
+      "mean": {
+        "mae": 7.169252153894796,
+        "rmse": 8.50256536749705
+      },
+      "linear": {
+        "mae": 0.21599421402903118,
+        "rmse": 0.27525601939225086
+      },
+      "quadratic": {
+        "mae": 0.12140530964954317,
+        "rmse": 0.2508207761710008
+      },
+      "adaptive": {
+        "mae": 0.12781169882958143,
+        "rmse": 0.2548571390984505
+      },
+      "validation_best": {
+        "mae": 0.12140530964954317,
+        "rmse": 0.2508207761710008
+      },
+      "regime": {
+        "mae": 0.12211935836858623,
+        "rmse": 0.2518388783676901
+      }
+    },
+    "testN": 2205,
+    "quadraticRelativeRmseImprovement": 8.877278424356227,
+    "quadraticFoldWins": 4,
+    "adaptiveImprovementVsLinear": 7.410875278527939,
+    "adaptiveImprovementVsQuadratic": -1.6092617960395073,
+    "adaptiveRegressionsVsLinear": 1,
+    "detectors": {
+      "level": {
+        "tp": 6,
+        "fp": 85,
+        "fn": 815,
+        "tn": 1290,
+        "precision": 0.06593406593406594,
+        "recall": 0.007308160779537149,
+        "f1": 0.013157894736842105,
+        "fpr": 0.06181818181818182
+      },
+      "relational": {
+        "tp": 78,
+        "fp": 67,
+        "fn": 743,
+        "tn": 1308,
+        "precision": 0.5379310344827586,
+        "recall": 0.09500609013398295,
+        "f1": 0.16149068322981366,
+        "fpr": 0.04872727272727273
+      }
+    }
+  },
+  "chronological": {
+    "groups": 194,
+    "cycles": 2205,
+    "target": "TS4 cycle mean",
+    "inputs": [
+      "TS1",
+      "TS2",
+      "TS3"
+    ],
+    "folds": [
+      {
+        "fold": 0,
+        "train": 1352,
+        "validation": 517,
+        "test": 336,
+        "methods": {
+          "mean": {
+            "n": 336,
+            "mae": 15.134359422255134,
+            "rmse": 15.137396313462778
+          },
+          "linear": {
+            "n": 336,
+            "mae": 0.7609209218270767,
+            "rmse": 0.762755366573448,
+            "lambda": 0.0001,
+            "val_rmse": 0.6933288454453147
+          },
+          "quadratic": {
+            "n": 336,
+            "mae": 0.535407379871962,
+            "rmse": 0.5422406020509719,
+            "lambda": 0.0001,
+            "val_rmse": 0.4846762811670828
+          },
+          "adaptive": {
+            "n": 336,
+            "mae": 0.5909008103526533,
+            "rmse": 0.600417675412653
+          },
+          "validation_best": {
+            "n": 336,
+            "mae": 0.535407379871962,
+            "rmse": 0.5422406020509719
+          },
+          "regime": {
+            "n": 336,
+            "mae": 0.535407379871962,
+            "rmse": 0.5422406020509719
+          }
+        },
+        "choices": {
+          "linear": 66,
+          "quadratic": 270,
+          "ood": 66
+        },
+        "validation_best": "quadratic",
+        "target_leakage_control": "PASS",
+        "regime": {
+          "conditional": {
+            "stable": {
+              "selected": "quadratic",
+              "n": 511,
+              "blocks": 39,
+              "errors": {
+                "linear": 0.6909844543768024,
+                "quadratic": 0.48103793167192094
+              }
+            },
+            "rupture": {
+              "selected": "quadratic",
+              "n": 6,
+              "blocks": 1,
+              "errors": {
+                "linear": 0.8701163030230916,
+                "quadratic": 0.7308578473887968
+              }
+            }
+          },
+          "thresholds": {
+            "level": 1.0934897191662856,
+            "relational": 3.222348445570801
+          },
+          "scale": [
+            0.38982533857291807,
+            0.12885225978371254,
+            0.14932290374855464
+          ],
+          "choices": {
+            "linear": 0,
+            "quadratic": 336
+          }
+        },
+        "detectors": {
+          "level": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 167,
+            "tn": 169
+          },
+          "relational": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 167,
+            "tn": 169
+          }
+        },
+        "regime_target_control": "PASS"
+      }
+    ],
+    "methods": {
+      "mean": {
+        "mae": 15.134359422255134,
+        "rmse": 15.137396313462778
+      },
+      "linear": {
+        "mae": 0.7609209218270767,
+        "rmse": 0.762755366573448
+      },
+      "quadratic": {
+        "mae": 0.535407379871962,
+        "rmse": 0.5422406020509719
+      },
+      "adaptive": {
+        "mae": 0.5909008103526533,
+        "rmse": 0.600417675412653
+      },
+      "validation_best": {
+        "mae": 0.535407379871962,
+        "rmse": 0.5422406020509719
+      },
+      "regime": {
+        "mae": 0.535407379871962,
+        "rmse": 0.5422406020509719
+      }
+    },
+    "testN": 336,
+    "quadraticRelativeRmseImprovement": 28.910286860792876,
+    "quadraticFoldWins": 1,
+    "adaptiveImprovementVsLinear": 21.2830611589231,
+    "adaptiveImprovementVsQuadratic": -10.729014600093034,
+    "adaptiveRegressionsVsLinear": 0,
+    "detectors": {
+      "level": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 167,
+        "tn": 169,
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "fpr": 0
+      },
+      "relational": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 167,
+        "tn": 169,
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "fpr": 0
+      }
+    }
+  }
+}
