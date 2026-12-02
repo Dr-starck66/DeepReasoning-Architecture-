@@ -1,0 +1,356 @@
+{
+  "source_blobs": {
+    "profile": "2e6d48cf40bf129168f9e5fca316279be8d00c47",
+    "TS1": "f535430295d7b2e9614da967ff9a0adfcd47dd7b",
+    "TS2": "6b88316415e31dfd60d51b2d57795b1645b10e66",
+    "TS3": "0637af7ad24a46794fd682ea1181d983f6e86255",
+    "TS4": "ff84977e644e19c96d6dff6f189f9fa7ec146fd5"
+  },
+  "execution": "actual JS from connector data; Node CLI not executed",
+  "method": "HOPE-style adaptation of historical local error principle, original HOPE runtime not invoked",
+  "limitations": "same corpus used in earlier experiments; retrospective grouped folds and chronological holdout not independent instrument; no online updates",
+  "grouped": {
+    "groups": 194,
+    "cycles": 2205,
+    "target": "TS4 cycle mean",
+    "inputs": [
+      "TS1",
+      "TS2",
+      "TS3"
+    ],
+    "folds": [
+      {
+        "fold": 0,
+        "train": 1284,
+        "validation": 675,
+        "test": 246,
+        "methods": {
+          "mean": {
+            "n": 246,
+            "mae": 7.68451574612282,
+            "rmse": 8.665210912600553
+          },
+          "linear": {
+            "n": 246,
+            "mae": 0.19898828689290685,
+            "rmse": 0.2222555810370019,
+            "lambda": 0.01,
+            "val_rmse": 0.3139820452410699
+          },
+          "quadratic": {
+            "n": 246,
+            "mae": 0.08483660156662684,
+            "rmse": 0.11026097206717644,
+            "lambda": 0.01,
+            "val_rmse": 0.21883219864314749
+          },
+          "adaptive": {
+            "n": 246,
+            "mae": 0.13398222084388814,
+            "rmse": 0.1717666834850848
+          },
+          "validation_best": {
+            "n": 246,
+            "mae": 0.08483660156662684,
+            "rmse": 0.11026097206717644
+          }
+        },
+        "choices": {
+          "linear": 81,
+          "quadratic": 165,
+          "ood": 1
+        },
+        "validation_best": "quadratic",
+        "target_leakage_control": "PASS"
+      },
+      {
+        "fold": 1,
+        "train": 1192,
+        "validation": 338,
+        "test": 675,
+        "methods": {
+          "mean": {
+            "n": 675,
+            "mae": 6.657775110116825,
+            "rmse": 8.380873575545822
+          },
+          "linear": {
+            "n": 675,
+            "mae": 0.24079683092707455,
+            "rmse": 0.3156392566964229,
+            "lambda": 0.01,
+            "val_rmse": 0.20073725676566095
+          },
+          "quadratic": {
+            "n": 675,
+            "mae": 0.134580446194403,
+            "rmse": 0.22627177627055542,
+            "lambda": 0.01,
+            "val_rmse": 0.09624492539665952
+          },
+          "adaptive": {
+            "n": 675,
+            "mae": 0.1352509883398072,
+            "rmse": 0.22664812707313006
+          },
+          "validation_best": {
+            "n": 675,
+            "mae": 0.134580446194403,
+            "rmse": 0.22627177627055542
+          }
+        },
+        "choices": {
+          "linear": 7,
+          "quadratic": 668,
+          "ood": 7
+        },
+        "validation_best": "quadratic",
+        "target_leakage_control": "PASS"
+      },
+      {
+        "fold": 2,
+        "train": 1550,
+        "validation": 317,
+        "test": 338,
+        "methods": {
+          "mean": {
+            "n": 338,
+            "mae": 6.901136796462426,
+            "rmse": 8.382297629804041
+          },
+          "linear": {
+            "n": 338,
+            "mae": 0.16718084619452672,
+            "rmse": 0.18989746908043845,
+            "lambda": 0.01,
+            "val_rmse": 0.2293842028926287
+          },
+          "quadratic": {
+            "n": 338,
+            "mae": 0.08097217053248602,
+            "rmse": 0.10043984983891711,
+            "lambda": 1,
+            "val_rmse": 0.1420456693149793
+          },
+          "adaptive": {
+            "n": 338,
+            "mae": 0.08225483018472964,
+            "rmse": 0.10166882642706408
+          },
+          "validation_best": {
+            "n": 338,
+            "mae": 0.08097217053248602,
+            "rmse": 0.10043984983891711
+          }
+        },
+        "choices": {
+          "linear": 10,
+          "quadratic": 328,
+          "ood": 10
+        },
+        "validation_best": "quadratic",
+        "target_leakage_control": "PASS"
+      },
+      {
+        "fold": 3,
+        "train": 1259,
+        "validation": 629,
+        "test": 317,
+        "methods": {
+          "mean": {
+            "n": 317,
+            "mae": 7.339191007125131,
+            "rmse": 8.600897691335994
+          },
+          "linear": {
+            "n": 317,
+            "mae": 0.20964817868843122,
+            "rmse": 0.26778863850040674,
+            "lambda": 0.01,
+            "val_rmse": 0.32087503974046544
+          },
+          "quadratic": {
+            "n": 317,
+            "mae": 0.12210415678549821,
+            "rmse": 0.1651739299881045,
+            "lambda": 0.01,
+            "val_rmse": 0.18884239808530717
+          },
+          "adaptive": {
+            "n": 317,
+            "mae": 0.12953172824449094,
+            "rmse": 0.16927445798749802
+          },
+          "validation_best": {
+            "n": 317,
+            "mae": 0.12210415678549821,
+            "rmse": 0.1651739299881045
+          }
+        },
+        "choices": {
+          "linear": 40,
+          "quadratic": 277,
+          "ood": 0
+        },
+        "validation_best": "quadratic",
+        "target_leakage_control": "PASS"
+      },
+      {
+        "fold": 4,
+        "train": 1330,
+        "validation": 246,
+        "test": 629,
+        "methods": {
+          "mean": {
+            "n": 629,
+            "mae": 7.575046327503954,
+            "rmse": 8.581959477354506
+          },
+          "linear": {
+            "n": 629,
+            "mae": 0.22545733517424588,
+            "rmse": 0.28956966826405955,
+            "lambda": 0.01,
+            "val_rmse": 0.21184633411533307
+          },
+          "quadratic": {
+            "n": 629,
+            "mae": 0.142943547328533,
+            "rmse": 0.37639101453376367,
+            "lambda": 0.0001,
+            "val_rmse": 0.10102892459152002
+          },
+          "adaptive": {
+            "n": 629,
+            "mae": 0.14102871543134884,
+            "rmse": 0.3755446145954564
+          },
+          "validation_best": {
+            "n": 629,
+            "mae": 0.142943547328533,
+            "rmse": 0.37639101453376367
+          }
+        },
+        "choices": {
+          "linear": 19,
+          "quadratic": 610,
+          "ood": 19
+        },
+        "validation_best": "quadratic",
+        "target_leakage_control": "PASS"
+      }
+    ],
+    "methods": {
+      "mean": {
+        "mae": 7.169252153894796,
+        "rmse": 8.50256536749705
+      },
+      "linear": {
+        "mae": 0.21599421402903118,
+        "rmse": 0.27525601939225086
+      },
+      "quadratic": {
+        "mae": 0.12140530964954317,
+        "rmse": 0.2508207761710008
+      },
+      "adaptive": {
+        "mae": 0.12781169882958143,
+        "rmse": 0.2548571390984505
+      },
+      "validation_best": {
+        "mae": 0.12140530964954317,
+        "rmse": 0.2508207761710008
+      }
+    },
+    "testN": 2205,
+    "quadraticRelativeRmseImprovement": 8.877278424356227,
+    "quadraticFoldWins": 4,
+    "adaptiveImprovementVsLinear": 7.410875278527939,
+    "adaptiveImprovementVsQuadratic": -1.6092617960395073,
+    "adaptiveRegressionsVsLinear": 1
+  },
+  "chronological": {
+    "groups": 194,
+    "cycles": 2205,
+    "target": "TS4 cycle mean",
+    "inputs": [
+      "TS1",
+      "TS2",
+      "TS3"
+    ],
+    "folds": [
+      {
+        "fold": 0,
+        "train": 1352,
+        "validation": 517,
+        "test": 336,
+        "methods": {
+          "mean": {
+            "n": 336,
+            "mae": 15.134359422255134,
+            "rmse": 15.137396313462778
+          },
+          "linear": {
+            "n": 336,
+            "mae": 0.7609209218270767,
+            "rmse": 0.762755366573448,
+            "lambda": 0.0001,
+            "val_rmse": 0.6933288454453147
+          },
+          "quadratic": {
+            "n": 336,
+            "mae": 0.535407379871962,
+            "rmse": 0.5422406020509719,
+            "lambda": 0.0001,
+            "val_rmse": 0.4846762811670828
+          },
+          "adaptive": {
+            "n": 336,
+            "mae": 0.5909008103526533,
+            "rmse": 0.600417675412653
+          },
+          "validation_best": {
+            "n": 336,
+            "mae": 0.535407379871962,
+            "rmse": 0.5422406020509719
+          }
+        },
+        "choices": {
+          "linear": 66,
+          "quadratic": 270,
+          "ood": 66
+        },
+        "validation_best": "quadratic",
+        "target_leakage_control": "PASS"
+      }
+    ],
+    "methods": {
+      "mean": {
+        "mae": 15.134359422255134,
+        "rmse": 15.137396313462778
+      },
+      "linear": {
+        "mae": 0.7609209218270767,
+        "rmse": 0.762755366573448
+      },
+      "quadratic": {
+        "mae": 0.535407379871962,
+        "rmse": 0.5422406020509719
+      },
+      "adaptive": {
+        "mae": 0.5909008103526533,
+        "rmse": 0.600417675412653
+      },
+      "validation_best": {
+        "mae": 0.535407379871962,
+        "rmse": 0.5422406020509719
+      }
+    },
+    "testN": 336,
+    "quadraticRelativeRmseImprovement": 28.910286860792876,
+    "quadraticFoldWins": 1,
+    "adaptiveImprovementVsLinear": 21.2830611589231,
+    "adaptiveImprovementVsQuadratic": -10.729014600093034,
+    "adaptiveRegressionsVsLinear": 0
+  }
+}
