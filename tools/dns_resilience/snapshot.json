@@ -1,0 +1,8 @@
+{
+  "research/math_lab_service/package.json": {
+    "repo": "Dr-starck66/DeepReasoning-Architecture-",
+    "commit": "7d894dc3e4e232238ad8289e367a919221b93ff7",
+    "sha": "3ea4f17ab8aab0b3a2f959e33d5900e8c865b69b",
+    "content": "{\n  \"name\": \"astra-math-lab-omega\",\n  \"version\": \"0.6.0\",\n  \"private\": true,\n  \"type\": \"module\",\n  \"scripts\": {\n    \"test\": \"node --test tests/*.test.mjs\"\n  },\n  \"engines\": {\n    \"node\": \">=20\"\n  },\n  \"dependencies\": {\n    \"@neondatabase/serverless\": \"1.2.1\"\n  }\n}\n"
+  }
+}
