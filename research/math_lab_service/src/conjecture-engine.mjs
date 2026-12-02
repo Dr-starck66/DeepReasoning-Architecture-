@@ -170,3 +170,37 @@ export function discoverObservability(A,c) {
   }
   return {status:'UNVERIFIED',proof:{kind:'FINITE_ONLY',method:'bounded certificate search exhausted; no general inference'},model:{A,c},novelty:'UNVERIFIED',prize_eligible:false};
 }
+
+/** Rational coefficient certificates; no claim of general nonlinear identifiability. */
+export function exactPolynomialRelation(A,c){
+ const n=c?.length;
+ if(!Number.isInteger(n)||n<1||n>15||!Array.isArray(A)||A.length<1||A.length>8||!A.every(r=>Array.isArray(r)&&r.length===n&&r.every(v=>Number.isSafeInteger(v)&&Math.abs(v)<=100))||!c.every(v=>Number.isSafeInteger(v)&&Math.abs(v)<=100))throw new RangeError("Invalid bounded coefficient model");
+ const gcd=(a,b)=>{if(a<0n)a=-a;if(b<0n)b=-b;while(b)[a,b]=[b,a%b];return a};
+ const f=(a,b=1n)=>{if(!b)throw Error("zero denominator");if(b<0n){a=-a;b=-b;}const g=gcd(a,b);return [a/g,b/g]};
+ const sub=(a,b)=>f(a[0]*b[1]-b[0]*a[1],a[1]*b[1]);
+ const mul=(a,b)=>f(a[0]*b[0],a[1]*b[1]);
+ const div=(a,b)=>f(a[0]*b[1],a[1]*b[0]);
+ const m=A.length,mat=c.map((v,j)=>[...A.map(r=>f(BigInt(r[j]))),f(BigInt(v))]);
+ let k=0;const pivots=[];
+ for(let col=0;col<m&&k<n;col++){
+   const p=mat.findIndex((r,i)=>i>=k&&r[col][0]!==0n);if(p<0)continue;
+   [mat[k],mat[p]]=[mat[p],mat[k]];const q=mat[k][col];mat[k]=mat[k].map(v=>div(v,q));
+   for(let i=0;i<n;i++)if(i!==k){const v=mat[i][col];if(v[0])mat[i]=mat[i].map((x,j)=>sub(x,mul(v,mat[k][j])));}
+   pivots.push(col);k++;
+ }
+ if(mat.some(r=>r.slice(0,m).every(v=>v[0]===0n)&&r[m][0]!==0n))
+   return {status:"UNVERIFIED",proof:{kind:"FINITE_ONLY",method:"No linear polynomial combination exists; nonlinear recoverability is not ruled out"},novelty:"UNVERIFIED",prize_eligible:false};
+ const w=Array.from({length:m},()=>f(0n));pivots.forEach((p,i)=>w[p]=mat[i][m]);
+ let D=1n;for(const [,d] of w)D=D*d/gcd(D,d);const W=w.map(([a,b])=>a*(D/b));
+ if(c.some((v,j)=>BigInt(v)*D!==A.reduce((s,r,i)=>s+BigInt(r[j])*W[i],0n)))throw Error("Independent integer identity check failed");
+ return {status:"PROVED_ELEMENTARY",proof:{kind:"UNIVERSAL_EXACT",method:"Coefficient identity D*target = sum(W_i*measurement_i) in a shared monomial basis",denominator:String(D),numerators:W.map(String)},novelty:"UNVERIFIED",prize_eligible:false};
+}
+export function discoverQuadraticRelation(A,c){
+ if(c?.length!==6)throw new RangeError("Basis must be [1,x,y,x^2,xy,y^2]");
+ const r=exactPolynomialRelation(A,c);if(r.status==="PROVED_ELEMENTARY")return r;
+ const value=(p,x,y)=>p[0]+p[1]*x+p[2]*y+p[3]*x*x+p[4]*x*y+p[5]*y*y,seen=new Map();
+ for(let x=-3;x<=3;x++)for(let y=-3;y<=3;y++){const measures=A.map(p=>value(p,x,y)),target=value(c,x,y),key=JSON.stringify(measures),old=seen.get(key);
+ if(old&&old.target!==target)return {status:"DISPROVED",proof:{kind:"FINITE_COUNTEREXAMPLE",method:"Two states with equal polynomial measurements and unequal target"},counterexample:{state1:old.state,state2:[x,y],measurements:measures,target1:old.target,target2:target},novelty:"UNVERIFIED",prize_eligible:false};
+ if(!old)seen.set(key,{state:[x,y],target});}
+ return r;
+}
