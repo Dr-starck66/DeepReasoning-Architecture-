@@ -1,4 +1,5 @@
 import json
+import base64
 import socket
 import tempfile
 import unittest
@@ -39,4 +40,23 @@ class Recovery(unittest.TestCase):
         with self.assertRaises(RuntimeError): self.run_recovery(None)
     def test_path_traversal(self):
         with self.assertRaises(ValueError): recover(REPO,COMMIT,'../bad',SHA,self.tmp.name,SNAP,dns_failure)
+    def test_binary_snapshot_and_cache(self):
+        binary = bytes(range(256)) * 16
+        sha = blob_sha(binary)
+        snapshot = {PATH:{**SNAP[PATH], 'sha':sha, 'encoding':'base64', 'content':base64.encodebytes(binary).decode('ascii')}}
+        data, trace = recover(REPO,COMMIT,PATH,sha,self.tmp.name,snapshot,dns_failure)
+        self.assertEqual(data,binary)
+        self.assertEqual(trace[-1]['source'],'authorized_connector_snapshot')
+        data, trace = recover(REPO,COMMIT,PATH,sha,self.tmp.name,None,dns_failure)
+        self.assertEqual(data,binary)
+        self.assertEqual(trace[-1]['source'],'verified_local_cache')
+    def test_invalid_base64(self):
+        with self.assertRaises(RuntimeError): self.run_recovery({PATH:{**SNAP[PATH],'encoding':'base64','content':'%%%'}})
+    def test_corrupt_binary(self):
+        with self.assertRaises(RuntimeError): self.run_recovery({PATH:{**SNAP[PATH],'encoding':'base64','content':'AAEC'}})
+    def test_unsupported_encoding(self):
+        with self.assertRaises(RuntimeError): self.run_recovery({PATH:{**SNAP[PATH],'encoding':'hex'}})
+    def test_oversized_direct(self):
+        _,trace=self.run_recovery(fetch=lambda *a:b'x'*(8*1024*1024+1))
+        self.assertEqual(trace[-1]['source'],'authorized_connector_snapshot')
 if __name__=='__main__': unittest.main()
