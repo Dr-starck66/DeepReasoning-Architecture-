@@ -1,6 +1,6 @@
 {
   "schema": "universal-skill-intelligence/public-repos-v1",
-  "timestamp": "2026-11-29T16:28:21.723Z",
+  "timestamp": "2026-12-06T16:33:18.675Z",
   "owner": "Dr-starck66",
   "privacy": "Only already public GitHub repositories. No private repo access or repository secrets.",
   "status": "PASS",
@@ -60,13 +60,13 @@
           "name": "football-match-performance-analysis",
           "url": "https://skills.sh/crawlora-org/crawlora-skills/football-match-performance-analysis",
           "status": "UNVERIFIED",
-          "score": 25
+          "score": 26
         },
         {
           "name": "football-player-comparison",
           "url": "https://skills.sh/crawlora-org/crawlora-skills/football-player-comparison",
           "status": "UNVERIFIED",
-          "score": 11
+          "score": 12
         },
         {
           "name": "hockey-analytics",
@@ -398,7 +398,7 @@
           "name": "quantitative-research",
           "url": "https://skills.sh/omer-metin/skills-for-antigravity/quantitative-research",
           "status": "CANDIDATE_REVIEW_REQUIRED",
-          "score": 60
+          "score": 61
         },
         {
           "name": "finlab",
