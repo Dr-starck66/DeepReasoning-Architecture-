@@ -1,5 +1,6 @@
 """ASTRA DNS RESILIENCE: verified, pinned source recovery (stdlib only)."""
 import argparse
+import base64
 import hashlib
 import json
 import os
@@ -23,6 +24,8 @@ def identity(repo, commit, path, sha):
     return p
 
 def verify(data, expected):
+    if not isinstance(data, bytes) or len(data) > 8 * 1024 * 1024:
+        raise ValueError("Invalid or oversized blob")
     if blob_sha(data) != expected:
         raise ValueError("Git blob integrity mismatch")
     return data
@@ -44,7 +47,15 @@ def recover(repo, commit, path, sha, cache, snapshot=None, fetch=direct):
             record = snapshot[path]
             if record["repo"] != repo or record["commit"] != commit or record["sha"] != sha:
                 raise ValueError("Snapshot provenance mismatch")
-            return record["content"].encode("utf-8")
+            encoding = record.get("encoding", "utf-8")
+            if encoding == "utf-8":
+                return record["content"].encode("utf-8")
+            if encoding == "base64":
+                encoded = record["content"]
+                if not isinstance(encoded, str) or len(encoded) > 12 * 1024 * 1024:
+                    raise ValueError("Invalid or oversized base64")
+                return base64.b64decode("".join(encoded.split()), validate=True)
+            raise ValueError("Unsupported snapshot encoding")
         sources.append(("authorized_connector_snapshot", connector))
     sources.append(("verified_local_cache", cache.read_bytes))
     for name, load in sources:
