@@ -1,12 +1,12 @@
 {
   "schema": "universal-skills/fleet-ci-v1",
-  "checkedAt": "2026-11-30T23:27:42.138Z",
+  "checkedAt": "2026-12-07T23:52:38.713Z",
   "status": "PARTIAL",
   "scope": "Actual GitHub Actions step outcomes on current default-branch HEAD; not runtime health, skills adoption or organic traffic",
   "summary": {
     "checked": 22,
-    "pass": 2,
-    "fail": 8,
+    "pass": 3,
+    "fail": 7,
     "unverified": 12
   },
   "results": [
@@ -20,13 +20,13 @@
       "repository": "Dr-starck66/aureus-x",
       "status": "UNVERIFIED",
       "reason": "Only generic workflow success; functional proof missing",
-      "run": "https://github.com/Dr-starck66/aureus-x/actions/runs/38718549326"
+      "run": "https://github.com/Dr-starck66/aureus-x/actions/runs/47601575940"
     },
     {
       "repository": "Dr-starck66/betgpt-railway",
       "status": "FAIL",
-      "reason": "Workflow failed on current HEAD: ASTRA Single-Source Release Gate Ω",
-      "run": "https://github.com/Dr-starck66/betgpt-railway/actions/runs/46535337536"
+      "reason": "Workflow failed on current HEAD: BetGPT Ω — Forward Prediction Accuracy (shadow-only)",
+      "run": "https://github.com/Dr-starck66/betgpt-railway/actions/runs/47928253730"
     },
     {
       "repository": "Dr-starck66/bio-mimic-x-discovery-factory",
@@ -38,7 +38,7 @@
       "repository": "Dr-starck66/DeepReasoning-Architecture-",
       "status": "UNVERIFIED",
       "reason": "CI currently running",
-      "run": "https://github.com/Dr-starck66/DeepReasoning-Architecture-/actions/runs/46536775118"
+      "run": "https://github.com/Dr-starck66/DeepReasoning-Architecture-/actions/runs/47948500175"
     },
     {
       "repository": "Dr-starck66/dr--house-diagnostic-ai",
@@ -68,7 +68,7 @@
       "repository": "Dr-starck66/library",
       "status": "UNVERIFIED",
       "reason": "Only generic workflow success; functional proof missing",
-      "run": "https://github.com/Dr-starck66/library/actions/runs/38718474873"
+      "run": "https://github.com/Dr-starck66/library/actions/runs/47602507922"
     },
     {
       "repository": "Dr-starck66/mimic-iii-clinical-database-demo-1-4",
@@ -114,9 +114,9 @@
     },
     {
       "repository": "Dr-starck66/site-1082d3b2",
-      "status": "FAIL",
-      "reason": "Workflow failed on current HEAD: RefundMoneyNow Editorial Autopilot",
-      "run": "https://github.com/Dr-starck66/site-1082d3b2/actions/runs/46348014330"
+      "status": "PASS",
+      "reason": "1 executable test/build/lint steps passed on current HEAD",
+      "run": "https://github.com/Dr-starck66/site-1082d3b2/actions/runs/47627922230"
     },
     {
       "repository": "Dr-starck66/site-457f566a",
@@ -128,7 +128,7 @@
       "repository": "Dr-starck66/splatforge-platform",
       "status": "UNVERIFIED",
       "reason": "Only generic workflow success; functional proof missing",
-      "run": "https://github.com/Dr-starck66/splatforge-platform/actions/runs/40509554058"
+      "run": "https://github.com/Dr-starck66/splatforge-platform/actions/runs/47602475690"
     },
     {
       "repository": "Dr-starck66/wayb",
@@ -140,7 +140,7 @@
       "repository": "Dr-starck66/zip-github",
       "status": "PASS",
       "reason": "1 executable test/build/lint steps passed on current HEAD",
-      "run": "https://github.com/Dr-starck66/zip-github/actions/runs/46528712393"
+      "run": "https://github.com/Dr-starck66/zip-github/actions/runs/47928455468"
     }
   ]
 }
