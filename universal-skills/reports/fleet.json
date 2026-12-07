@@ -1,7 +1,7 @@
 {
   "schema": "universal-skills/fleet-v1",
-  "timestamp": "2026-11-30T22:39:06.343Z",
-  "sourceCatalogDate": "2026-11-29T16:28:21.723Z",
+  "timestamp": "2026-12-07T22:55:41.642Z",
+  "sourceCatalogDate": "2026-12-06T16:33:18.675Z",
   "status": "PASS",
   "statusScope": "PASS means public source-tree inventory fetched; NEVER site health, skills adoption or success",
   "privacy": "Only existing public GitHub repositories. No private data queried or printed.",
@@ -18,7 +18,7 @@
     {
       "repository": "Dr-starck66/AION-ARC",
       "category": "application-building",
-      "checkedAt": "2026-11-30T22:39:04.279Z",
+      "checkedAt": "2026-12-07T22:55:39.632Z",
       "publicUrl": "https://github.com/Dr-starck66/AION-ARC",
       "categorySelection": "HEURISTIC_REVIEW_REQUIRED",
       "skillCandidates": [
@@ -86,7 +86,7 @@
     {
       "repository": "Dr-starck66/aureus-x",
       "category": "domain-archives",
-      "checkedAt": "2026-11-30T22:39:04.337Z",
+      "checkedAt": "2026-12-07T22:55:39.687Z",
       "publicUrl": "https://github.com/Dr-starck66/aureus-x",
       "categorySelection": "HEURISTIC_REVIEW_REQUIRED",
       "skillCandidates": [
@@ -115,7 +115,7 @@
         {
           "name": "source-tree",
           "status": "PASS",
-          "evidence": "Git tree SHA bdd426781be9, 14 visible files"
+          "evidence": "Git tree SHA 17a8a329ee9d, 14 visible files"
         },
         {
           "name": "project-files",
@@ -154,7 +154,7 @@
     {
       "repository": "Dr-starck66/betgpt-railway",
       "category": "sport-analysis",
-      "checkedAt": "2026-11-30T22:39:04.382Z",
+      "checkedAt": "2026-12-07T22:55:39.787Z",
       "publicUrl": "https://github.com/Dr-starck66/betgpt-railway",
       "categorySelection": "HEURISTIC_REVIEW_REQUIRED",
       "skillCandidates": [
@@ -183,7 +183,7 @@
         {
           "name": "source-tree",
           "status": "PASS",
-          "evidence": "Git tree SHA 523623ad9554, 1316 visible files"
+          "evidence": "Git tree SHA 4715ca631c05, 1316 visible files"
         },
         {
           "name": "project-files",
@@ -222,7 +222,7 @@
     {
       "repository": "Dr-starck66/bio-mimic-x-discovery-factory",
       "category": "scientific-research",
-      "checkedAt": "2026-11-30T22:39:04.304Z",
+      "checkedAt": "2026-12-07T22:55:39.717Z",
       "publicUrl": "https://github.com/Dr-starck66/bio-mimic-x-discovery-factory",
       "categorySelection": "HEURISTIC_REVIEW_REQUIRED",
       "skillCandidates": [
@@ -251,12 +251,12 @@
         {
           "name": "source-tree",
           "status": "PASS",
-          "evidence": "Git tree SHA d2cd872b6933, 487 visible files"
+          "evidence": "Git tree SHA 869bc1f091a0, 488 visible files"
         },
         {
           "name": "project-files",
           "status": "PASS",
-          "evidence": "487 visible Git files"
+          "evidence": "488 visible Git files"
         },
         {
           "name": "test-files",
@@ -290,7 +290,7 @@
     {
       "repository": "Dr-starck66/DeepReasoning-Architecture-",
       "category": "application-building",
-      "checkedAt": "2026-11-30T22:39:04.526Z",
+      "checkedAt": "2026-12-07T22:55:39.938Z",
       "publicUrl": "https://github.com/Dr-starck66/DeepReasoning-Architecture-",
       "categorySelection": "HEURISTIC_REVIEW_REQUIRED",
       "skillCandidates": [
@@ -319,17 +319,17 @@
         {
           "name": "source-tree",
           "status": "PASS",
-          "evidence": "Git tree SHA 70dff2baeb28, 49 visible files"
+          "evidence": "Git tree SHA bf51d4a521cc, 53 visible files"
         },
         {
           "name": "project-files",
           "status": "PASS",
-          "evidence": "49 visible Git files"
+          "evidence": "53 visible Git files"
         },
         {
           "name": "test-files",
           "status": "PASS",
-          "evidence": "5 declarations present; execution NOT checked"
+          "evidence": "6 declarations present; execution NOT checked"
         },
         {
           "name": "ci-workflows",
@@ -358,7 +358,7 @@
     {
       "repository": "Dr-starck66/dr--house-diagnostic-ai",
       "category": "future",
-      "checkedAt": "2026-11-30T22:39:04.617Z",
+      "checkedAt": "2026-12-07T22:55:39.990Z",
       "publicUrl": "https://github.com/Dr-starck66/dr--house-diagnostic-ai",
       "categorySelection": "HEURISTIC_REVIEW_REQUIRED",
       "skillCandidates": [
@@ -426,7 +426,7 @@
     {
       "repository": "Dr-starck66/ghost-operator-ai-",
       "category": "lead-generation",
-      "checkedAt": "2026-11-30T22:39:04.651Z",
+      "checkedAt": "2026-12-07T22:55:39.950Z",
       "publicUrl": "https://github.com/Dr-starck66/ghost-operator-ai-",
       "categorySelection": "HEURISTIC_REVIEW_REQUIRED",
       "skillCandidates": [
@@ -494,7 +494,7 @@
     {
       "repository": "Dr-starck66/le-courtisan-v1-1",
       "category": "future",
-      "checkedAt": "2026-11-30T22:39:04.683Z",
+      "checkedAt": "2026-12-07T22:55:40.049Z",
       "publicUrl": "https://github.com/Dr-starck66/le-courtisan-v1-1",
       "categorySelection": "HEURISTIC_REVIEW_REQUIRED",
       "skillCandidates": [
@@ -562,7 +562,7 @@
     {
       "repository": "Dr-starck66/le-harem-prive-fix-images-voix",
       "category": "future",
-      "checkedAt": "2026-11-30T22:39:04.880Z",
+      "checkedAt": "2026-12-07T22:55:40.239Z",
       "publicUrl": "https://github.com/Dr-starck66/le-harem-prive-fix-images-voix",
       "categorySelection": "HEURISTIC_REVIEW_REQUIRED",
       "skillCandidates": [
@@ -630,7 +630,7 @@
     {
       "repository": "Dr-starck66/library",
       "category": "application-building",
-      "checkedAt": "2026-11-30T22:39:05.051Z",
+      "checkedAt": "2026-12-07T22:55:40.278Z",
       "publicUrl": "https://github.com/Dr-starck66/library",
       "categorySelection": "HEURISTIC_REVIEW_REQUIRED",
       "skillCandidates": [
@@ -659,12 +659,12 @@
         {
           "name": "source-tree",
           "status": "PASS",
-          "evidence": "Git tree SHA 1edb30527555, 26 visible files"
+          "evidence": "Git tree SHA 11a59caf9b4d, 28 visible files"
         },
         {
           "name": "project-files",
           "status": "PASS",
-          "evidence": "26 visible Git files"
+          "evidence": "28 visible Git files"
         },
         {
           "name": "test-files",
@@ -698,7 +698,7 @@
     {
       "repository": "Dr-starck66/mimic-iii-clinical-database-demo-1-4",
       "category": "scientific-research",
-      "checkedAt": "2026-11-30T22:39:04.931Z",
+      "checkedAt": "2026-12-07T22:55:40.239Z",
       "publicUrl": "https://github.com/Dr-starck66/mimic-iii-clinical-database-demo-1-4",
       "categorySelection": "HEURISTIC_REVIEW_REQUIRED",
       "skillCandidates": [
@@ -766,7 +766,7 @@
     {
       "repository": "Dr-starck66/neuralys-download",
       "category": "future",
-      "checkedAt": "2026-11-30T22:39:05.006Z",
+      "checkedAt": "2026-12-07T22:55:40.327Z",
       "publicUrl": "https://github.com/Dr-starck66/neuralys-download",
       "categorySelection": "HEURISTIC_REVIEW_REQUIRED",
       "skillCandidates": [
@@ -834,7 +834,7 @@
     {
       "repository": "Dr-starck66/Nexus-jailbreack",
       "category": "future",
-      "checkedAt": "2026-11-30T22:39:05.158Z",
+      "checkedAt": "2026-12-07T22:55:40.492Z",
       "publicUrl": "https://github.com/Dr-starck66/Nexus-jailbreack",
       "categorySelection": "HEURISTIC_REVIEW_REQUIRED",
       "skillCandidates": [
@@ -902,7 +902,7 @@
     {
       "repository": "Dr-starck66/opportunityforge",
       "category": "lead-generation",
-      "checkedAt": "2026-11-30T22:39:05.175Z",
+      "checkedAt": "2026-12-07T22:55:40.553Z",
       "publicUrl": "https://github.com/Dr-starck66/opportunityforge",
       "categorySelection": "HEURISTIC_REVIEW_REQUIRED",
       "skillCandidates": [
@@ -970,7 +970,7 @@
     {
       "repository": "Dr-starck66/pantomime-dns-fix",
       "category": "seo-editorial",
-      "checkedAt": "2026-11-30T22:39:05.312Z",
+      "checkedAt": "2026-12-07T22:55:40.569Z",
       "publicUrl": "https://github.com/Dr-starck66/pantomime-dns-fix",
       "categorySelection": "HEURISTIC_REVIEW_REQUIRED",
       "skillCandidates": [
@@ -1038,7 +1038,7 @@
     {
       "repository": "Dr-starck66/QuantFlow---Institutional-Python-Trading-System",
       "category": "quant-analysis",
-      "checkedAt": "2026-11-30T22:39:05.379Z",
+      "checkedAt": "2026-12-07T22:55:40.622Z",
       "publicUrl": "https://github.com/Dr-starck66/QuantFlow---Institutional-Python-Trading-System",
       "categorySelection": "HEURISTIC_REVIEW_REQUIRED",
       "skillCandidates": [
@@ -1106,7 +1106,7 @@
     {
       "repository": "Dr-starck66/regen",
       "category": "seo-editorial",
-      "checkedAt": "2026-11-30T22:39:05.516Z",
+      "checkedAt": "2026-12-07T22:55:40.792Z",
       "publicUrl": "https://github.com/Dr-starck66/regen",
       "categorySelection": "HEURISTIC_REVIEW_REQUIRED",
       "skillCandidates": [
@@ -1174,7 +1174,7 @@
     {
       "repository": "Dr-starck66/site-1082d3b2",
       "category": "seo-editorial",
-      "checkedAt": "2026-11-30T22:39:05.509Z",
+      "checkedAt": "2026-12-07T22:55:40.904Z",
       "publicUrl": "https://github.com/Dr-starck66/site-1082d3b2",
       "categorySelection": "HEURISTIC_REVIEW_REQUIRED",
       "skillCandidates": [
@@ -1203,7 +1203,7 @@
         {
           "name": "source-tree",
           "status": "PASS",
-          "evidence": "Git tree SHA 1211f9a9960f, 259 visible files"
+          "evidence": "Git tree SHA 86d89d78ca20, 259 visible files"
         },
         {
           "name": "project-files",
@@ -1218,7 +1218,7 @@
         {
           "name": "ci-workflows",
           "status": "PASS",
-          "evidence": "7 workflow files present; execution NOT checked"
+          "evidence": "6 workflow files present; execution NOT checked"
         },
         {
           "name": "build-manifest",
@@ -1242,7 +1242,7 @@
     {
       "repository": "Dr-starck66/site-457f566a",
       "category": "seo-editorial",
-      "checkedAt": "2026-11-30T22:39:05.576Z",
+      "checkedAt": "2026-12-07T22:55:40.845Z",
       "publicUrl": "https://github.com/Dr-starck66/site-457f566a",
       "categorySelection": "HEURISTIC_REVIEW_REQUIRED",
       "skillCandidates": [
@@ -1310,7 +1310,7 @@
     {
       "repository": "Dr-starck66/splatforge-platform",
       "category": "application-building",
-      "checkedAt": "2026-11-30T22:39:05.733Z",
+      "checkedAt": "2026-12-07T22:55:40.958Z",
       "publicUrl": "https://github.com/Dr-starck66/splatforge-platform",
       "categorySelection": "HEURISTIC_REVIEW_REQUIRED",
       "skillCandidates": [
@@ -1339,12 +1339,12 @@
         {
           "name": "source-tree",
           "status": "PASS",
-          "evidence": "Git tree SHA cc810454f5cd, 27 visible files"
+          "evidence": "Git tree SHA 684b70d3d777, 28 visible files"
         },
         {
           "name": "project-files",
           "status": "PASS",
-          "evidence": "27 visible Git files"
+          "evidence": "28 visible Git files"
         },
         {
           "name": "test-files",
@@ -1378,7 +1378,7 @@
     {
       "repository": "Dr-starck66/wayb",
       "category": "future",
-      "checkedAt": "2026-11-30T22:39:06.343Z",
+      "checkedAt": "2026-12-07T22:55:41.641Z",
       "publicUrl": "https://github.com/Dr-starck66/wayb",
       "categorySelection": "HEURISTIC_REVIEW_REQUIRED",
       "skillCandidates": [
@@ -1446,7 +1446,7 @@
     {
       "repository": "Dr-starck66/zip-github",
       "category": "domain-archives",
-      "checkedAt": "2026-11-30T22:39:05.783Z",
+      "checkedAt": "2026-12-07T22:55:41.121Z",
       "publicUrl": "https://github.com/Dr-starck66/zip-github",
       "categorySelection": "HEURISTIC_REVIEW_REQUIRED",
       "skillCandidates": [
@@ -1475,12 +1475,12 @@
         {
           "name": "source-tree",
           "status": "PASS",
-          "evidence": "Git tree SHA fac30c2ad471, 895 visible files"
+          "evidence": "Git tree SHA df916059bfed, 911 visible files"
         },
         {
           "name": "project-files",
           "status": "PASS",
-          "evidence": "895 visible Git files"
+          "evidence": "911 visible Git files"
         },
         {
           "name": "test-files",
