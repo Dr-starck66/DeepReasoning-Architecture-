@@ -1,6 +1,6 @@
 {
   "schema": "universal-skill-intelligence/report-v1",
-  "timestamp": "2026-12-06T16:33:18.675Z",
+  "timestamp": "2026-12-13T23:03:20.652Z",
   "policy": {
     "autoInstall": false,
     "executeRemoteCode": false,
@@ -31,14 +31,14 @@
           "id": "vercel-labs/skills/find-skills",
           "name": "find-skills",
           "source": "vercel-labs/skills",
-          "installs": 4698556,
+          "installs": 4797293,
           "skillUrl": "https://skills.sh/vercel-labs/skills/find-skills",
           "repoUrl": "https://github.com/vercel-labs/skills",
           "repo": {
             "verified": true,
-            "stars": 42550,
+            "stars": 43547,
             "archived": false,
-            "pushedAt": "2026-12-06T01:54:11Z"
+            "pushedAt": "2026-12-11T04:30:39Z"
           },
           "audit": {
             "status": "CLEAN_STATIC_SCAN",
@@ -53,7 +53,7 @@
           "id": "vercel-labs/agent-skills/vercel-react-best-practices",
           "name": "vercel-react-best-practices",
           "source": "vercel-labs/agent-skills",
-          "installs": 964359,
+          "installs": 985287,
           "skillUrl": "https://skills.sh/vercel-labs/agent-skills/vercel-react-best-practices",
           "repoUrl": "https://github.com/vercel-labs/agent-skills",
           "score": 55,
@@ -63,7 +63,7 @@
           "id": "callstackincubator/agent-skills/react-native-best-practices",
           "name": "react-native-best-practices",
           "source": "callstackincubator/agent-skills",
-          "installs": 34929,
+          "installs": 35887,
           "skillUrl": "https://skills.sh/callstackincubator/agent-skills/react-native-best-practices",
           "repoUrl": "https://github.com/callstackincubator/agent-skills",
           "score": 35,
@@ -73,17 +73,37 @@
           "id": "huaweicloud/huaweicloud-skills/huawei-cloud-find-skills",
           "name": "huawei-cloud-find-skills",
           "source": "huaweicloud/huaweicloud-skills",
-          "installs": 22526,
+          "installs": 26198,
           "skillUrl": "https://skills.sh/huaweicloud/huaweicloud-skills/huawei-cloud-find-skills",
           "repoUrl": "https://github.com/huaweicloud/huaweicloud-skills",
+          "score": 35,
+          "status": "UNVERIFIED"
+        },
+        {
+          "id": "vercel-react-kit.surge.sh/react-best-practices",
+          "name": "react-best-practices",
+          "source": "vercel-react-kit.surge.sh",
+          "installs": 18918,
+          "skillUrl": "https://skills.sh/vercel-react-kit.surge.sh/react-best-practices",
+          "repoUrl": "https://github.com/vercel-react-kit.surge.sh",
           "score": 34,
+          "status": "UNVERIFIED"
+        },
+        {
+          "id": "vercel-react-kit.surge.sh/vercel-react-best-practices",
+          "name": "vercel-react-best-practices",
+          "source": "vercel-react-kit.surge.sh",
+          "installs": 16277,
+          "skillUrl": "https://skills.sh/vercel-react-kit.surge.sh/vercel-react-best-practices",
+          "repoUrl": "https://github.com/vercel-react-kit.surge.sh",
+          "score": 33,
           "status": "UNVERIFIED"
         },
         {
           "id": "qianwen-ai/qianwen-ai/qianwen-find-skills",
           "name": "qianwen-find-skills",
           "source": "qianwen-ai/qianwen-ai",
-          "installs": 3757,
+          "installs": 3809,
           "skillUrl": "https://skills.sh/qianwen-ai/qianwen-ai/qianwen-find-skills",
           "repoUrl": "https://github.com/qianwen-ai/qianwen-ai",
           "score": 28,
@@ -93,37 +113,17 @@
           "id": "callstackincubator/agent-skills/react-native-tv-best-practices",
           "name": "react-native-tv-best-practices",
           "source": "callstackincubator/agent-skills",
-          "installs": 3198,
+          "installs": 3355,
           "skillUrl": "https://skills.sh/callstackincubator/agent-skills/react-native-tv-best-practices",
           "repoUrl": "https://github.com/callstackincubator/agent-skills",
           "score": 28,
           "status": "UNVERIFIED"
         },
         {
-          "id": "alleneubank/claude-code/react-best-practices",
-          "name": "react-best-practices",
-          "source": "alleneubank/claude-code",
-          "installs": 3190,
-          "skillUrl": "https://skills.sh/alleneubank/claude-code/react-best-practices",
-          "repoUrl": "https://github.com/alleneubank/claude-code",
-          "score": 28,
-          "status": "UNVERIFIED"
-        },
-        {
-          "id": "mastra-ai/mastra/react-best-practices",
-          "name": "react-best-practices",
-          "source": "mastra-ai/mastra",
-          "installs": 2863,
-          "skillUrl": "https://skills.sh/mastra-ai/mastra/react-best-practices",
-          "repoUrl": "https://github.com/mastra-ai/mastra",
-          "score": 27,
-          "status": "UNVERIFIED"
-        },
-        {
           "id": "aliyun/alibabacloud-aiops-skills/alibabacloud-find-skills",
           "name": "alibabacloud-find-skills",
           "source": "aliyun/alibabacloud-aiops-skills",
-          "installs": 2278,
+          "installs": 2290,
           "skillUrl": "https://skills.sh/aliyun/alibabacloud-aiops-skills/alibabacloud-find-skills",
           "repoUrl": "https://github.com/aliyun/alibabacloud-aiops-skills",
           "score": 26,
@@ -133,7 +133,7 @@
           "id": "skills.volces.com/find-skills",
           "name": "find-skills",
           "source": "skills.volces.com",
-          "installs": 1569,
+          "installs": 1572,
           "skillUrl": "https://skills.sh/skills.volces.com/find-skills",
           "repoUrl": "https://github.com/skills.volces.com",
           "score": 25,
@@ -155,63 +155,65 @@
       ],
       "candidates": [
         {
+          "id": "github/awesome-copilot/python-pypi-package-builder",
+          "name": "python-pypi-package-builder",
+          "source": "github/awesome-copilot",
+          "installs": 961,
+          "skillUrl": "https://skills.sh/github/awesome-copilot/python-pypi-package-builder",
+          "repoUrl": "https://github.com/github/awesome-copilot",
+          "repo": {
+            "verified": true,
+            "stars": 42098,
+            "archived": false,
+            "pushedAt": "2026-12-12T20:42:40Z"
+          },
+          "audit": {
+            "status": "CLEAN_STATIC_SCAN",
+            "note": "Not a security certification",
+            "path": "skills/python-pypi-package-builder/SKILL.md",
+            "revisionPinned": false
+          },
+          "score": 88,
+          "status": "CANDIDATE_REVIEW_REQUIRED"
+        },
+        {
+          "id": "vercel-labs/emulate/github",
+          "name": "github",
+          "source": "vercel-labs/emulate",
+          "installs": 251,
+          "skillUrl": "https://skills.sh/vercel-labs/emulate/github",
+          "repoUrl": "https://github.com/vercel-labs/emulate",
+          "score": 39,
+          "status": "UNVERIFIED"
+        },
+        {
           "id": "mattpocock/skills/tdd",
           "name": "tdd",
           "source": "mattpocock/skills",
-          "installs": 1325486,
+          "installs": 1353013,
           "skillUrl": "https://skills.sh/mattpocock/skills/tdd",
           "repoUrl": "https://github.com/mattpocock/skills",
-          "repo": {
-            "verified": true,
-            "stars": 341030,
-            "archived": false,
-            "pushedAt": "2026-12-06T13:30:16Z"
-          },
-          "audit": {
-            "status": "UNVERIFIED",
-            "reason": "SKILL.md unavailable"
-          },
-          "score": 70,
+          "score": 35,
           "status": "UNVERIFIED"
         },
         {
           "id": "mattpocock/skills/code-review",
           "name": "code-review",
           "source": "mattpocock/skills",
-          "installs": 978003,
+          "installs": 1007337,
           "skillUrl": "https://skills.sh/mattpocock/skills/code-review",
           "repoUrl": "https://github.com/mattpocock/skills",
           "score": 35,
           "status": "UNVERIFIED"
         },
         {
-          "id": "mattpocock/skills/research",
-          "name": "research",
-          "source": "mattpocock/skills",
-          "installs": 882794,
-          "skillUrl": "https://skills.sh/mattpocock/skills/research",
-          "repoUrl": "https://github.com/mattpocock/skills",
-          "score": 35,
-          "status": "UNVERIFIED"
-        },
-        {
-          "id": "mattpocock/skills/git-guardrails-claude-code",
-          "name": "git-guardrails-claude-code",
-          "source": "mattpocock/skills",
-          "installs": 610098,
-          "skillUrl": "https://skills.sh/mattpocock/skills/git-guardrails-claude-code",
-          "repoUrl": "https://github.com/mattpocock/skills",
-          "score": 35,
-          "status": "UNVERIFIED"
-        },
-        {
-          "id": "mattpocock/skills/setup-pre-commit",
-          "name": "setup-pre-commit",
-          "source": "mattpocock/skills",
-          "installs": 598896,
-          "skillUrl": "https://skills.sh/mattpocock/skills/setup-pre-commit",
-          "repoUrl": "https://github.com/mattpocock/skills",
-          "score": 35,
+          "id": "wshobson/agents/github-actions-templates",
+          "name": "github-actions-templates",
+          "source": "wshobson/agents",
+          "installs": 19266,
+          "skillUrl": "https://skills.sh/wshobson/agents/github-actions-templates",
+          "repoUrl": "https://github.com/wshobson/agents",
+          "score": 34,
           "status": "UNVERIFIED"
         }
       ],
@@ -233,27 +235,27 @@
           "id": "anthropics/knowledge-work-plugins/seo-audit",
           "name": "seo-audit",
           "source": "anthropics/knowledge-work-plugins",
-          "installs": 4144,
+          "installs": 4227,
           "skillUrl": "https://skills.sh/anthropics/knowledge-work-plugins/seo-audit",
           "repoUrl": "https://github.com/anthropics/knowledge-work-plugins",
           "repo": {
             "verified": true,
-            "stars": 37672,
+            "stars": 38026,
             "archived": false,
-            "pushedAt": "2026-12-05T00:13:24Z"
+            "pushedAt": "2026-12-11T16:28:38Z"
           },
           "audit": {
             "status": "UNVERIFIED",
             "reason": "SKILL.md unavailable"
           },
-          "score": 83,
+          "score": 84,
           "status": "UNVERIFIED"
         },
         {
           "id": "coreyhaines31/marketingskills/seo-audit",
           "name": "seo-audit",
           "source": "coreyhaines31/marketingskills",
-          "installs": 277359,
+          "installs": 284766,
           "skillUrl": "https://skills.sh/coreyhaines31/marketingskills/seo-audit",
           "repoUrl": "https://github.com/coreyhaines31/marketingskills",
           "score": 35,
@@ -263,7 +265,7 @@
           "id": "coreyhaines31/marketingskills/ai-seo",
           "name": "ai-seo",
           "source": "coreyhaines31/marketingskills",
-          "installs": 183304,
+          "installs": 189487,
           "skillUrl": "https://skills.sh/coreyhaines31/marketingskills/ai-seo",
           "repoUrl": "https://github.com/coreyhaines31/marketingskills",
           "score": 35,
@@ -273,7 +275,7 @@
           "id": "squirrelscan/skills/audit-website",
           "name": "audit-website",
           "source": "squirrelscan/skills",
-          "installs": 80408,
+          "installs": 81575,
           "skillUrl": "https://skills.sh/squirrelscan/skills/audit-website",
           "repoUrl": "https://github.com/squirrelscan/skills",
           "score": 35,
@@ -283,7 +285,7 @@
           "id": "firecrawl/firecrawl-workflows/firecrawl-seo-audit",
           "name": "firecrawl-seo-audit",
           "source": "firecrawl/firecrawl-workflows",
-          "installs": 32585,
+          "installs": 32646,
           "skillUrl": "https://skills.sh/firecrawl/firecrawl-workflows/firecrawl-seo-audit",
           "repoUrl": "https://github.com/firecrawl/firecrawl-workflows",
           "score": 35,
@@ -313,12 +315,12 @@
           "id": "kishorkukreja/awesome-supply-chain/food-beverage-supply-chain",
           "name": "food-beverage-supply-chain",
           "source": "kishorkukreja/awesome-supply-chain",
-          "installs": 107,
+          "installs": 110,
           "skillUrl": "https://skills.sh/kishorkukreja/awesome-supply-chain/food-beverage-supply-chain",
           "repoUrl": "https://github.com/kishorkukreja/awesome-supply-chain",
           "repo": {
             "verified": true,
-            "stars": 104,
+            "stars": 108,
             "archived": false,
             "pushedAt": "2026-10-06T15:51:40Z"
           },
@@ -452,7 +454,7 @@
             "verified": true,
             "stars": 2,
             "archived": false,
-            "pushedAt": "2026-12-06T10:57:12Z"
+            "pushedAt": "2026-12-09T07:13:58Z"
           },
           "audit": {
             "status": "CLEAN_STATIC_SCAN",
@@ -572,14 +574,14 @@
           "id": "coreyhaines31/marketingskills/analytics-tracking",
           "name": "analytics-tracking",
           "source": "coreyhaines31/marketingskills",
-          "installs": 57822,
+          "installs": 57825,
           "skillUrl": "https://skills.sh/coreyhaines31/marketingskills/analytics-tracking",
           "repoUrl": "https://github.com/coreyhaines31/marketingskills",
           "repo": {
             "verified": true,
-            "stars": 64716,
+            "stars": 66139,
             "archived": false,
-            "pushedAt": "2026-12-06T11:04:09Z"
+            "pushedAt": "2026-12-11T18:26:58Z"
           },
           "audit": {
             "status": "UNVERIFIED",
@@ -592,7 +594,7 @@
           "id": "aaron-he-zhu/aaron-marketing-skills/conversion-signal-qa",
           "name": "conversion-signal-qa",
           "source": "aaron-he-zhu/aaron-marketing-skills",
-          "installs": 1250,
+          "installs": 1273,
           "skillUrl": "https://skills.sh/aaron-he-zhu/aaron-marketing-skills/conversion-signal-qa",
           "repoUrl": "https://github.com/aaron-he-zhu/aaron-marketing-skills",
           "score": 24,
@@ -602,17 +604,17 @@
           "id": "ncklrs/startup-os-skills/performance-marketer",
           "name": "performance-marketer",
           "source": "ncklrs/startup-os-skills",
-          "installs": 234,
+          "installs": 237,
           "skillUrl": "https://skills.sh/ncklrs/startup-os-skills/performance-marketer",
           "repoUrl": "https://github.com/ncklrs/startup-os-skills",
-          "score": 18,
+          "score": 19,
           "status": "UNVERIFIED"
         },
         {
           "id": "pawbytes/skill-suites/paw-mkt-analytics",
           "name": "paw-mkt-analytics",
           "source": "pawbytes/skill-suites",
-          "installs": 185,
+          "installs": 187,
           "skillUrl": "https://skills.sh/pawbytes/skill-suites/paw-mkt-analytics",
           "repoUrl": "https://github.com/pawbytes/skill-suites",
           "score": 18,
@@ -622,7 +624,7 @@
           "id": "finsilabs/awesome-ecommerce-skills/marketing-attribution-dashboard",
           "name": "marketing-attribution-dashboard",
           "source": "finsilabs/awesome-ecommerce-skills",
-          "installs": 89,
+          "installs": 93,
           "skillUrl": "https://skills.sh/finsilabs/awesome-ecommerce-skills/marketing-attribution-dashboard",
           "repoUrl": "https://github.com/finsilabs/awesome-ecommerce-skills",
           "score": 15,
@@ -694,14 +696,14 @@
           "id": "heygen-com/hyperframes/media-use",
           "name": "media-use",
           "source": "heygen-com/hyperframes",
-          "installs": 1718281,
+          "installs": 1798578,
           "skillUrl": "https://skills.sh/heygen-com/hyperframes/media-use",
           "repoUrl": "https://github.com/heygen-com/hyperframes",
           "repo": {
             "verified": true,
-            "stars": 96563,
+            "stars": 101971,
             "archived": false,
-            "pushedAt": "2026-12-06T16:26:17Z"
+            "pushedAt": "2026-12-13T22:56:36Z"
           },
           "audit": {
             "status": "CLEAN_STATIC_SCAN",
@@ -716,17 +718,17 @@
           "id": "mirage-hq/tesseract/tesseract-audio",
           "name": "tesseract-audio",
           "source": "mirage-hq/tesseract",
-          "installs": 306,
+          "installs": 390,
           "skillUrl": "https://skills.sh/mirage-hq/tesseract/tesseract-audio",
           "repoUrl": "https://github.com/mirage-hq/tesseract",
-          "score": 19,
+          "score": 20,
           "status": "UNVERIFIED"
         },
         {
           "id": "calesthio/generative-media-skills/midjourney-video",
           "name": "midjourney-video",
           "source": "calesthio/generative-media-skills",
-          "installs": 182,
+          "installs": 201,
           "skillUrl": "https://skills.sh/calesthio/generative-media-skills/midjourney-video",
           "repoUrl": "https://github.com/calesthio/generative-media-skills",
           "score": 18,
@@ -736,20 +738,20 @@
           "id": "martindelophy/ai-video-editor/edit-timeline-studio",
           "name": "edit-timeline-studio",
           "source": "martindelophy/ai-video-editor",
-          "installs": 171,
+          "installs": 181,
           "skillUrl": "https://skills.sh/martindelophy/ai-video-editor/edit-timeline-studio",
           "repoUrl": "https://github.com/martindelophy/ai-video-editor",
-          "score": 17,
+          "score": 18,
           "status": "UNVERIFIED"
         },
         {
           "id": "nguyenphp/antigravity-marketing/video-automation",
           "name": "video-automation",
           "source": "nguyenphp/antigravity-marketing",
-          "installs": 19,
+          "installs": 23,
           "skillUrl": "https://skills.sh/nguyenphp/antigravity-marketing/video-automation",
           "repoUrl": "https://github.com/nguyenphp/antigravity-marketing",
-          "score": 10,
+          "score": 11,
           "status": "UNVERIFIED"
         }
       ],
@@ -771,14 +773,14 @@
           "id": "mattpocock/skills/research",
           "name": "research",
           "source": "mattpocock/skills",
-          "installs": 882794,
+          "installs": 907242,
           "skillUrl": "https://skills.sh/mattpocock/skills/research",
           "repoUrl": "https://github.com/mattpocock/skills",
           "repo": {
             "verified": true,
-            "stars": 341030,
+            "stars": 346291,
             "archived": false,
-            "pushedAt": "2026-12-06T13:30:16Z"
+            "pushedAt": "2026-12-13T20:52:23Z"
           },
           "audit": {
             "status": "UNVERIFIED",
@@ -791,17 +793,17 @@
           "id": "briiirussell/cybersecurity-skills/osint-recon",
           "name": "osint-recon",
           "source": "briiirussell/cybersecurity-skills",
-          "installs": 553,
+          "installs": 582,
           "skillUrl": "https://skills.sh/briiirussell/cybersecurity-skills/osint-recon",
           "repoUrl": "https://github.com/briiirussell/cybersecurity-skills",
-          "score": 21,
+          "score": 22,
           "status": "UNVERIFIED"
         },
         {
           "id": "sickn33/agentic-awesome-skills/malware-analyst",
           "name": "malware-analyst",
           "source": "sickn33/agentic-awesome-skills",
-          "installs": 341,
+          "installs": 345,
           "skillUrl": "https://skills.sh/sickn33/agentic-awesome-skills/malware-analyst",
           "repoUrl": "https://github.com/sickn33/agentic-awesome-skills",
           "score": 20,
@@ -811,7 +813,7 @@
           "id": "coreyhaines31/cybersecurity-skills/osint-recon",
           "name": "osint-recon",
           "source": "coreyhaines31/cybersecurity-skills",
-          "installs": 34,
+          "installs": 37,
           "skillUrl": "https://skills.sh/coreyhaines31/cybersecurity-skills/osint-recon",
           "repoUrl": "https://github.com/coreyhaines31/cybersecurity-skills",
           "score": 12,
@@ -846,14 +848,14 @@
           "id": "mattpocock/skills/research",
           "name": "research",
           "source": "mattpocock/skills",
-          "installs": 882794,
+          "installs": 907242,
           "skillUrl": "https://skills.sh/mattpocock/skills/research",
           "repoUrl": "https://github.com/mattpocock/skills",
           "repo": {
             "verified": true,
-            "stars": 341030,
+            "stars": 346291,
             "archived": false,
-            "pushedAt": "2026-12-06T13:30:16Z"
+            "pushedAt": "2026-12-13T20:52:23Z"
           },
           "audit": {
             "status": "UNVERIFIED",
@@ -866,7 +868,7 @@
           "id": "k-dense-ai/scientific-agent-skills/peer-review",
           "name": "peer-review",
           "source": "k-dense-ai/scientific-agent-skills",
-          "installs": 2638,
+          "installs": 2709,
           "skillUrl": "https://skills.sh/k-dense-ai/scientific-agent-skills/peer-review",
           "repoUrl": "https://github.com/k-dense-ai/scientific-agent-skills",
           "score": 27,
@@ -896,7 +898,7 @@
           "id": "omer-metin/skills-for-antigravity/scientific-method",
           "name": "scientific-method",
           "source": "omer-metin/skills-for-antigravity",
-          "installs": 19,
+          "installs": 20,
           "skillUrl": "https://skills.sh/omer-metin/skills-for-antigravity/scientific-method",
           "repoUrl": "https://github.com/omer-metin/skills-for-antigravity",
           "score": 10,
@@ -928,52 +930,62 @@
       ],
       "candidates": [
         {
+          "id": "mattpocock/skills/research",
+          "name": "research",
+          "source": "mattpocock/skills",
+          "installs": 907242,
+          "skillUrl": "https://skills.sh/mattpocock/skills/research",
+          "repoUrl": "https://github.com/mattpocock/skills",
+          "repo": {
+            "verified": true,
+            "stars": 346291,
+            "archived": false,
+            "pushedAt": "2026-12-13T20:52:23Z"
+          },
+          "audit": {
+            "status": "UNVERIFIED",
+            "reason": "SKILL.md unavailable"
+          },
+          "score": 70,
+          "status": "UNVERIFIED"
+        },
+        {
           "id": "davila7/claude-code-templates/geopandas",
           "name": "geopandas",
           "source": "davila7/claude-code-templates",
           "installs": 413,
           "skillUrl": "https://skills.sh/davila7/claude-code-templates/geopandas",
           "repoUrl": "https://github.com/davila7/claude-code-templates",
-          "repo": {
-            "verified": true,
-            "stars": 34849,
-            "archived": false,
-            "pushedAt": "2026-12-06T03:18:24Z"
-          },
-          "audit": {
-            "status": "UNVERIFIED",
-            "reason": "SKILL.md unavailable"
-          },
-          "score": 55,
+          "score": 20,
           "status": "UNVERIFIED"
         },
         {
           "id": "curiositech/some_claude_skills/geospatial-data-pipeline",
           "name": "geospatial-data-pipeline",
           "source": "curiositech/some_claude_skills",
-          "installs": 370,
+          "installs": 375,
           "skillUrl": "https://skills.sh/curiositech/some_claude_skills/geospatial-data-pipeline",
           "repoUrl": "https://github.com/curiositech/some_claude_skills",
           "score": 20,
           "status": "UNVERIFIED"
         },
         {
-          "id": "itallstartedwithaidea/agent-skills/session-archaeology",
-          "name": "session-archaeology",
-          "source": "itallstartedwithaidea/agent-skills",
-          "installs": 93,
-          "skillUrl": "https://skills.sh/itallstartedwithaidea/agent-skills/session-archaeology",
-          "repoUrl": "https://github.com/itallstartedwithaidea/agent-skills",
+          "id": "dragoon0x/taste-skills/version-archaeology",
+          "name": "version-archaeology",
+          "source": "dragoon0x/taste-skills",
+          "installs": 97,
+          "skillUrl": "https://skills.sh/dragoon0x/taste-skills/version-archaeology",
+          "repoUrl": "https://github.com/dragoon0x/taste-skills",
           "score": 15,
           "status": "UNVERIFIED"
         },
         {
-          "id": "dragoon0x/taste-skills/version-archaeology",
-          "name": "version-archaeology",
-          "source": "dragoon0x/taste-skills",
-          "installs": 91,
-          "skillUrl": "https://skills.sh/dragoon0x/taste-skills/version-archaeology",
-          "repoUrl": "https://github.com/dragoon0x/taste-skills",
+          "id": "itallstartedwithaidea/agent-skills/session-archaeology",
+          "name": "session-archaeology",
+          "source": "itallstartedwithaidea/agent-skills",
+          "installs": 94,
+          "skillUrl": "https://skills.sh/itallstartedwithaidea/agent-skills/session-archaeology",
+          "repoUrl": "https://github.com/itallstartedwithaidea/agent-skills",
           "score": 15,
           "status": "UNVERIFIED"
         },
@@ -991,7 +1003,7 @@
           "id": "leonchaox/qinyan-academic-skills/geopandas",
           "name": "geopandas",
           "source": "leonchaox/qinyan-academic-skills",
-          "installs": 77,
+          "installs": 79,
           "skillUrl": "https://skills.sh/leonchaox/qinyan-academic-skills/geopandas",
           "repoUrl": "https://github.com/leonchaox/qinyan-academic-skills",
           "score": 15,
@@ -1031,7 +1043,7 @@
           "id": "modbender/skill-library-mcp/familysearch",
           "name": "familysearch",
           "source": "modbender/skill-library-mcp",
-          "installs": 10,
+          "installs": 11,
           "skillUrl": "https://skills.sh/modbender/skill-library-mcp/familysearch",
           "repoUrl": "https://github.com/modbender/skill-library-mcp",
           "score": 8,
@@ -1068,22 +1080,12 @@
           "status": "UNVERIFIED"
         },
         {
-          "id": "avizmarlon/agent-skills/dns-and-whois-tools",
-          "name": "dns-and-whois-tools",
-          "source": "avizmarlon/agent-skills",
+          "id": "igocan-ai/alibaba-international-ai-skills/customer-background-check",
+          "name": "customer-background-check",
+          "source": "igocan-ai/alibaba-international-ai-skills",
           "installs": 2,
-          "skillUrl": "https://skills.sh/avizmarlon/agent-skills/dns-and-whois-tools",
-          "repoUrl": "https://github.com/avizmarlon/agent-skills",
-          "score": 3,
-          "status": "UNVERIFIED"
-        },
-        {
-          "id": "skills-il/education/israeli-heritage-explorer",
-          "name": "israeli-heritage-explorer",
-          "source": "skills-il/education",
-          "installs": 2,
-          "skillUrl": "https://skills.sh/skills-il/education/israeli-heritage-explorer",
-          "repoUrl": "https://github.com/skills-il/education",
+          "skillUrl": "https://skills.sh/igocan-ai/alibaba-international-ai-skills/customer-background-check",
+          "repoUrl": "https://github.com/igocan-ai/alibaba-international-ai-skills",
           "score": 3,
           "status": "UNVERIFIED"
         }
@@ -1106,14 +1108,14 @@
           "id": "vercel-labs/agent-browser/agent-browser",
           "name": "agent-browser",
           "source": "vercel-labs/agent-browser",
-          "installs": 1809265,
+          "installs": 1945977,
           "skillUrl": "https://skills.sh/vercel-labs/agent-browser/agent-browser",
           "repoUrl": "https://github.com/vercel-labs/agent-browser",
           "repo": {
             "verified": true,
-            "stars": 55728,
+            "stars": 56226,
             "archived": false,
-            "pushedAt": "2026-12-06T11:16:52Z"
+            "pushedAt": "2026-12-13T22:13:19Z"
           },
           "audit": {
             "status": "CLEAN_STATIC_SCAN",
@@ -1128,7 +1130,7 @@
           "id": "vercel-labs/agent-skills/web-design-guidelines",
           "name": "web-design-guidelines",
           "source": "vercel-labs/agent-skills",
-          "installs": 948570,
+          "installs": 976775,
           "skillUrl": "https://skills.sh/vercel-labs/agent-skills/web-design-guidelines",
           "repoUrl": "https://github.com/vercel-labs/agent-skills",
           "score": 55,
@@ -1138,10 +1140,10 @@
           "id": "affaan-m/ecc/browser-qa",
           "name": "browser-qa",
           "source": "affaan-m/ecc",
-          "installs": 12855,
+          "installs": 13455,
           "skillUrl": "https://skills.sh/affaan-m/ecc/browser-qa",
           "repoUrl": "https://github.com/affaan-m/ecc",
-          "score": 32,
+          "score": 33,
           "status": "UNVERIFIED"
         },
         {
@@ -1158,7 +1160,7 @@
           "id": "manutej/luxor-claude-marketplace/playwright-visual-testing",
           "name": "playwright-visual-testing",
           "source": "manutej/luxor-claude-marketplace",
-          "installs": 1429,
+          "installs": 1440,
           "skillUrl": "https://skills.sh/manutej/luxor-claude-marketplace/playwright-visual-testing",
           "repoUrl": "https://github.com/manutej/luxor-claude-marketplace",
           "score": 25,
@@ -1183,12 +1185,12 @@
           "id": "omer-metin/skills-for-antigravity/quantitative-research",
           "name": "quantitative-research",
           "source": "omer-metin/skills-for-antigravity",
-          "installs": 2819,
+          "installs": 2842,
           "skillUrl": "https://skills.sh/omer-metin/skills-for-antigravity/quantitative-research",
           "repoUrl": "https://github.com/omer-metin/skills-for-antigravity",
           "repo": {
             "verified": true,
-            "stars": 253,
+            "stars": 267,
             "archived": false,
             "pushedAt": "2026-01-22T14:24:32Z"
           },
@@ -1205,7 +1207,7 @@
           "id": "koreal6803/finlab-ai/finlab",
           "name": "finlab",
           "source": "koreal6803/finlab-ai",
-          "installs": 2041,
+          "installs": 2052,
           "skillUrl": "https://skills.sh/koreal6803/finlab-ai/finlab",
           "repoUrl": "https://github.com/koreal6803/finlab-ai",
           "score": 26,
@@ -1215,7 +1217,7 @@
           "id": "gauss314/skills/backtesting",
           "name": "backtesting",
           "source": "gauss314/skills",
-          "installs": 351,
+          "installs": 356,
           "skillUrl": "https://skills.sh/gauss314/skills/backtesting",
           "repoUrl": "https://github.com/gauss314/skills",
           "score": 20,
@@ -1260,14 +1262,14 @@
           "id": "vercel-labs/agent-browser/agent-browser",
           "name": "agent-browser",
           "source": "vercel-labs/agent-browser",
-          "installs": 1809265,
+          "installs": 1945977,
           "skillUrl": "https://skills.sh/vercel-labs/agent-browser/agent-browser",
           "repoUrl": "https://github.com/vercel-labs/agent-browser",
           "repo": {
             "verified": true,
-            "stars": 55728,
+            "stars": 56226,
             "archived": false,
-            "pushedAt": "2026-12-06T11:16:52Z"
+            "pushedAt": "2026-12-13T22:13:19Z"
           },
           "audit": {
             "status": "CLEAN_STATIC_SCAN",
@@ -1282,7 +1284,7 @@
           "id": "mattpocock/skills/tdd",
           "name": "tdd",
           "source": "mattpocock/skills",
-          "installs": 1325486,
+          "installs": 1353013,
           "skillUrl": "https://skills.sh/mattpocock/skills/tdd",
           "repoUrl": "https://github.com/mattpocock/skills",
           "score": 35,
@@ -1292,27 +1294,27 @@
           "id": "claude-office-skills/skills/browser-automation",
           "name": "Browser Automation",
           "source": "claude-office-skills/skills",
-          "installs": 5543,
+          "installs": 5631,
           "skillUrl": "https://skills.sh/claude-office-skills/skills/browser-automation",
           "repoUrl": "https://github.com/claude-office-skills/skills",
-          "score": 29,
+          "score": 30,
           "status": "UNVERIFIED"
         },
         {
           "id": "czlonkowski/n8n-skills/using-n8n-mcp-skills",
           "name": "using-n8n-mcp-skills",
           "source": "czlonkowski/n8n-skills",
-          "installs": 2368,
+          "installs": 2501,
           "skillUrl": "https://skills.sh/czlonkowski/n8n-skills/using-n8n-mcp-skills",
           "repoUrl": "https://github.com/czlonkowski/n8n-skills",
-          "score": 26,
+          "score": 27,
           "status": "UNVERIFIED"
         },
         {
           "id": "proffesor-for-testing/agentic-qe/qe-github-workflow-automation",
           "name": "qe-github-workflow-automation",
           "source": "proffesor-for-testing/agentic-qe",
-          "installs": 87,
+          "installs": 88,
           "skillUrl": "https://skills.sh/proffesor-for-testing/agentic-qe/qe-github-workflow-automation",
           "repoUrl": "https://github.com/proffesor-for-testing/agentic-qe",
           "score": 15,
