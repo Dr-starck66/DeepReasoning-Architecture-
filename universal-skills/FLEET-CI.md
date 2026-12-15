@@ -1,14 +1,14 @@
 # UNIVERSAL SKILLS Omega - CI executables par projet
 
-Inventaire du 2026-12-07T23:52:38.713Z. PASS = au moins une etape test/build/lint executee sur le dernier commit.
+Inventaire du 2026-12-15T07:44:59.417Z. PASS = au moins une etape test/build/lint executee sur le dernier commit.
 
 | Projet | Statut | Preuve | Motif |
 | --- | --- | --- | --- |
 | Dr-starck66/AION-ARC | UNVERIFIED | [GitHub Actions](https://github.com/Dr-starck66/AION-ARC/actions/runs/41902085557) | Only generic workflow success; functional proof missing |
 | Dr-starck66/aureus-x | UNVERIFIED | [GitHub Actions](https://github.com/Dr-starck66/aureus-x/actions/runs/47601575940) | Only generic workflow success; functional proof missing |
-| Dr-starck66/betgpt-railway | FAIL | [GitHub Actions](https://github.com/Dr-starck66/betgpt-railway/actions/runs/47928253730) | Workflow failed on current HEAD: BetGPT Ω — Forward Prediction Accuracy (shadow-only) |
+| Dr-starck66/betgpt-railway | UNVERIFIED | Non prouve | No completed CI on current HEAD |
 | Dr-starck66/bio-mimic-x-discovery-factory | UNVERIFIED | Non prouve | No completed CI on current HEAD |
-| Dr-starck66/DeepReasoning-Architecture- | UNVERIFIED | [GitHub Actions](https://github.com/Dr-starck66/DeepReasoning-Architecture-/actions/runs/47948500175) | CI currently running |
+| Dr-starck66/DeepReasoning-Architecture- | UNVERIFIED | [GitHub Actions](https://github.com/Dr-starck66/DeepReasoning-Architecture-/actions/runs/49490728403) | CI currently running |
 | Dr-starck66/dr--house-diagnostic-ai | UNVERIFIED | [GitHub Actions](https://github.com/Dr-starck66/dr--house-diagnostic-ai/actions/runs/38718514319) | Only generic workflow success; functional proof missing |
 | Dr-starck66/ghost-operator-ai- | UNVERIFIED | [GitHub Actions](https://github.com/Dr-starck66/ghost-operator-ai-/actions/runs/40120399991) | Only generic workflow success; functional proof missing |
 | Dr-starck66/le-courtisan-v1-1 | FAIL | [GitHub Actions](https://github.com/Dr-starck66/le-courtisan-v1-1/actions/runs/38718527901) | Workflow failed on current HEAD: ASTRA MASTER GATE Omega |
@@ -25,6 +25,6 @@ Inventaire du 2026-12-07T23:52:38.713Z. PASS = au moins une etape test/build/lin
 | Dr-starck66/site-457f566a | FAIL | [GitHub Actions](https://github.com/Dr-starck66/site-457f566a/actions/runs/38718579514) | Workflow failed on current HEAD: ASTRA MASTER GATE Omega |
 | Dr-starck66/splatforge-platform | UNVERIFIED | [GitHub Actions](https://github.com/Dr-starck66/splatforge-platform/actions/runs/47602475690) | Only generic workflow success; functional proof missing |
 | Dr-starck66/wayb | FAIL | [GitHub Actions](https://github.com/Dr-starck66/wayb/actions/runs/38718520185) | Workflow failed on current HEAD: Deploy GitHub Pages |
-| Dr-starck66/zip-github | PASS | [GitHub Actions](https://github.com/Dr-starck66/zip-github/actions/runs/47928455468) | 1 executable test/build/lint steps passed on current HEAD |
+| Dr-starck66/zip-github | PASS | [GitHub Actions](https://github.com/Dr-starck66/zip-github/actions/runs/49469345770) | 1 executable test/build/lint steps passed on current HEAD |
 
 Les projets prives sont audites exclusivement dans leur registre confidentiel.
