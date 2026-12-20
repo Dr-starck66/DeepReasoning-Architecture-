@@ -19,11 +19,11 @@ Inventaire public : 22 dépôts vérifiés dans l'espace de noms GitHub Dr-starc
 | [Dr-starck66/neuralys-download](https://github.com/Dr-starck66/neuralys-download) | future | [agent-browser](https://skills.sh/vercel-labs/agent-browser/agent-browser) | REVIEW_REQUIRED |
 | [Dr-starck66/Nexus-jailbreack](https://github.com/Dr-starck66/Nexus-jailbreack) | future | [agent-browser](https://skills.sh/vercel-labs/agent-browser/agent-browser) | REVIEW_REQUIRED |
 | [Dr-starck66/opportunityforge](https://github.com/Dr-starck66/opportunityforge) | lead-generation | [analytics-tracking](https://skills.sh/coreyhaines31/marketingskills/analytics-tracking) | REVIEW_REQUIRED |
-| [Dr-starck66/pantomime-dns-fix](https://github.com/Dr-starck66/pantomime-dns-fix) | seo-editorial | [seo-audit](https://skills.sh/anthropics/knowledge-work-plugins/seo-audit) | REVIEW_REQUIRED |
+| [Dr-starck66/pantomime-dns-fix](https://github.com/Dr-starck66/pantomime-dns-fix) | seo-editorial | [seo-audit](https://skills.sh/coreyhaines31/marketingskills/seo-audit) | REVIEW_REQUIRED |
 | [Dr-starck66/QuantFlow---Institutional-Python-Trading-System](https://github.com/Dr-starck66/QuantFlow---Institutional-Python-Trading-System) | quant-analysis | [quantitative-research](https://skills.sh/omer-metin/skills-for-antigravity/quantitative-research) | REVIEW_REQUIRED |
-| [Dr-starck66/regen](https://github.com/Dr-starck66/regen) | seo-editorial | [seo-audit](https://skills.sh/anthropics/knowledge-work-plugins/seo-audit) | REVIEW_REQUIRED |
-| [Dr-starck66/site-1082d3b2](https://github.com/Dr-starck66/site-1082d3b2) | seo-editorial | [seo-audit](https://skills.sh/anthropics/knowledge-work-plugins/seo-audit) | REVIEW_REQUIRED |
-| [Dr-starck66/site-457f566a](https://github.com/Dr-starck66/site-457f566a) | seo-editorial | [seo-audit](https://skills.sh/anthropics/knowledge-work-plugins/seo-audit) | REVIEW_REQUIRED |
+| [Dr-starck66/regen](https://github.com/Dr-starck66/regen) | seo-editorial | [seo-audit](https://skills.sh/coreyhaines31/marketingskills/seo-audit) | REVIEW_REQUIRED |
+| [Dr-starck66/site-1082d3b2](https://github.com/Dr-starck66/site-1082d3b2) | seo-editorial | [seo-audit](https://skills.sh/coreyhaines31/marketingskills/seo-audit) | REVIEW_REQUIRED |
+| [Dr-starck66/site-457f566a](https://github.com/Dr-starck66/site-457f566a) | seo-editorial | [seo-audit](https://skills.sh/coreyhaines31/marketingskills/seo-audit) | REVIEW_REQUIRED |
 | [Dr-starck66/splatforge-platform](https://github.com/Dr-starck66/splatforge-platform) | application-building | [agent-browser](https://skills.sh/vercel-labs/agent-browser/agent-browser) | REVIEW_REQUIRED |
 | [Dr-starck66/wayb](https://github.com/Dr-starck66/wayb) | future | [agent-browser](https://skills.sh/vercel-labs/agent-browser/agent-browser) | REVIEW_REQUIRED |
 | [Dr-starck66/zip-github](https://github.com/Dr-starck66/zip-github) | domain-archives | [wayback-site-recovery](https://skills.sh/nazroll/wayback-site-recovery/wayback-site-recovery) | REVIEW_REQUIRED |

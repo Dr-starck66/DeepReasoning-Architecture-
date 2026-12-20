@@ -1,6 +1,6 @@
 {
   "schema": "universal-skill-intelligence/public-repos-v1",
-  "timestamp": "2026-12-13T23:03:20.652Z",
+  "timestamp": "2026-12-20T13:42:04.147Z",
   "owner": "Dr-starck66",
   "privacy": "Only already public GitHub repositories. No private repo access or repository secrets.",
   "status": "PASS",
@@ -60,7 +60,7 @@
           "name": "football-match-performance-analysis",
           "url": "https://skills.sh/crawlora-org/crawlora-skills/football-match-performance-analysis",
           "status": "UNVERIFIED",
-          "score": 26
+          "score": 27
         },
         {
           "name": "football-player-comparison",
@@ -370,19 +370,19 @@
       "skills": [
         {
           "name": "seo-audit",
-          "url": "https://skills.sh/anthropics/knowledge-work-plugins/seo-audit",
-          "status": "UNVERIFIED",
-          "score": 84
-        },
-        {
-          "name": "seo-audit",
           "url": "https://skills.sh/coreyhaines31/marketingskills/seo-audit",
-          "status": "UNVERIFIED",
-          "score": 35
+          "status": "CANDIDATE_REVIEW_REQUIRED",
+          "score": 80
         },
         {
           "name": "ai-seo",
           "url": "https://skills.sh/coreyhaines31/marketingskills/ai-seo",
+          "status": "UNVERIFIED",
+          "score": 35
+        },
+        {
+          "name": "audit-website",
+          "url": "https://skills.sh/squirrelscan/skills/audit-website",
           "status": "UNVERIFIED",
           "score": 35
         }
@@ -422,19 +422,19 @@
       "skills": [
         {
           "name": "seo-audit",
-          "url": "https://skills.sh/anthropics/knowledge-work-plugins/seo-audit",
-          "status": "UNVERIFIED",
-          "score": 84
-        },
-        {
-          "name": "seo-audit",
           "url": "https://skills.sh/coreyhaines31/marketingskills/seo-audit",
-          "status": "UNVERIFIED",
-          "score": 35
+          "status": "CANDIDATE_REVIEW_REQUIRED",
+          "score": 80
         },
         {
           "name": "ai-seo",
           "url": "https://skills.sh/coreyhaines31/marketingskills/ai-seo",
+          "status": "UNVERIFIED",
+          "score": 35
+        },
+        {
+          "name": "audit-website",
+          "url": "https://skills.sh/squirrelscan/skills/audit-website",
           "status": "UNVERIFIED",
           "score": 35
         }
@@ -448,19 +448,19 @@
       "skills": [
         {
           "name": "seo-audit",
-          "url": "https://skills.sh/anthropics/knowledge-work-plugins/seo-audit",
-          "status": "UNVERIFIED",
-          "score": 84
-        },
-        {
-          "name": "seo-audit",
           "url": "https://skills.sh/coreyhaines31/marketingskills/seo-audit",
-          "status": "UNVERIFIED",
-          "score": 35
+          "status": "CANDIDATE_REVIEW_REQUIRED",
+          "score": 80
         },
         {
           "name": "ai-seo",
           "url": "https://skills.sh/coreyhaines31/marketingskills/ai-seo",
+          "status": "UNVERIFIED",
+          "score": 35
+        },
+        {
+          "name": "audit-website",
+          "url": "https://skills.sh/squirrelscan/skills/audit-website",
           "status": "UNVERIFIED",
           "score": 35
         }
@@ -474,19 +474,19 @@
       "skills": [
         {
           "name": "seo-audit",
-          "url": "https://skills.sh/anthropics/knowledge-work-plugins/seo-audit",
-          "status": "UNVERIFIED",
-          "score": 84
-        },
-        {
-          "name": "seo-audit",
           "url": "https://skills.sh/coreyhaines31/marketingskills/seo-audit",
-          "status": "UNVERIFIED",
-          "score": 35
+          "status": "CANDIDATE_REVIEW_REQUIRED",
+          "score": 80
         },
         {
           "name": "ai-seo",
           "url": "https://skills.sh/coreyhaines31/marketingskills/ai-seo",
+          "status": "UNVERIFIED",
+          "score": 35
+        },
+        {
+          "name": "audit-website",
+          "url": "https://skills.sh/squirrelscan/skills/audit-website",
           "status": "UNVERIFIED",
           "score": 35
         }
