@@ -1,7 +1,7 @@
 {
   "schema": "universal-skills/fleet-v1",
-  "timestamp": "2026-12-15T06:42:41.923Z",
-  "sourceCatalogDate": "2026-12-13T23:03:20.652Z",
+  "timestamp": "2026-12-21T19:02:22.426Z",
+  "sourceCatalogDate": "2026-12-20T13:42:04.147Z",
   "status": "PASS",
   "statusScope": "PASS means public source-tree inventory fetched; NEVER site health, skills adoption or success",
   "privacy": "Only existing public GitHub repositories. No private data queried or printed.",
@@ -18,7 +18,7 @@
     {
       "repository": "Dr-starck66/AION-ARC",
       "category": "application-building",
-      "checkedAt": "2026-12-15T06:42:39.867Z",
+      "checkedAt": "2026-12-21T19:02:20.995Z",
       "publicUrl": "https://github.com/Dr-starck66/AION-ARC",
       "categorySelection": "HEURISTIC_REVIEW_REQUIRED",
       "skillCandidates": [
@@ -86,7 +86,7 @@
     {
       "repository": "Dr-starck66/aureus-x",
       "category": "domain-archives",
-      "checkedAt": "2026-12-15T06:42:39.904Z",
+      "checkedAt": "2026-12-21T19:02:20.972Z",
       "publicUrl": "https://github.com/Dr-starck66/aureus-x",
       "categorySelection": "HEURISTIC_REVIEW_REQUIRED",
       "skillCandidates": [
@@ -154,7 +154,7 @@
     {
       "repository": "Dr-starck66/betgpt-railway",
       "category": "sport-analysis",
-      "checkedAt": "2026-12-15T06:42:40.414Z",
+      "checkedAt": "2026-12-21T19:02:21.196Z",
       "publicUrl": "https://github.com/Dr-starck66/betgpt-railway",
       "categorySelection": "HEURISTIC_REVIEW_REQUIRED",
       "skillCandidates": [
@@ -183,7 +183,7 @@
         {
           "name": "source-tree",
           "status": "PASS",
-          "evidence": "Git tree SHA 5bcbfb553077, 1316 visible files"
+          "evidence": "Git tree SHA 7dd0f711aa64, 1316 visible files"
         },
         {
           "name": "project-files",
@@ -222,7 +222,7 @@
     {
       "repository": "Dr-starck66/bio-mimic-x-discovery-factory",
       "category": "scientific-research",
-      "checkedAt": "2026-12-15T06:42:40.463Z",
+      "checkedAt": "2026-12-21T19:02:20.987Z",
       "publicUrl": "https://github.com/Dr-starck66/bio-mimic-x-discovery-factory",
       "categorySelection": "HEURISTIC_REVIEW_REQUIRED",
       "skillCandidates": [
@@ -251,12 +251,12 @@
         {
           "name": "source-tree",
           "status": "PASS",
-          "evidence": "Git tree SHA 7871687f2b7c, 494 visible files"
+          "evidence": "Git tree SHA 3cc69f162e72, 508 visible files"
         },
         {
           "name": "project-files",
           "status": "PASS",
-          "evidence": "494 visible Git files"
+          "evidence": "508 visible Git files"
         },
         {
           "name": "test-files",
@@ -290,7 +290,7 @@
     {
       "repository": "Dr-starck66/DeepReasoning-Architecture-",
       "category": "application-building",
-      "checkedAt": "2026-12-15T06:42:40.637Z",
+      "checkedAt": "2026-12-21T19:02:21.254Z",
       "publicUrl": "https://github.com/Dr-starck66/DeepReasoning-Architecture-",
       "categorySelection": "HEURISTIC_REVIEW_REQUIRED",
       "skillCandidates": [
@@ -319,7 +319,7 @@
         {
           "name": "source-tree",
           "status": "PASS",
-          "evidence": "Git tree SHA 138338b8c359, 53 visible files"
+          "evidence": "Git tree SHA d1e32daec623, 53 visible files"
         },
         {
           "name": "project-files",
@@ -358,7 +358,7 @@
     {
       "repository": "Dr-starck66/dr--house-diagnostic-ai",
       "category": "future",
-      "checkedAt": "2026-12-15T06:42:40.278Z",
+      "checkedAt": "2026-12-21T19:02:21.282Z",
       "publicUrl": "https://github.com/Dr-starck66/dr--house-diagnostic-ai",
       "categorySelection": "HEURISTIC_REVIEW_REQUIRED",
       "skillCandidates": [
@@ -426,7 +426,7 @@
     {
       "repository": "Dr-starck66/ghost-operator-ai-",
       "category": "lead-generation",
-      "checkedAt": "2026-12-15T06:42:40.851Z",
+      "checkedAt": "2026-12-21T19:02:21.242Z",
       "publicUrl": "https://github.com/Dr-starck66/ghost-operator-ai-",
       "categorySelection": "HEURISTIC_REVIEW_REQUIRED",
       "skillCandidates": [
@@ -494,7 +494,7 @@
     {
       "repository": "Dr-starck66/le-courtisan-v1-1",
       "category": "future",
-      "checkedAt": "2026-12-15T06:42:40.770Z",
+      "checkedAt": "2026-12-21T19:02:21.398Z",
       "publicUrl": "https://github.com/Dr-starck66/le-courtisan-v1-1",
       "categorySelection": "HEURISTIC_REVIEW_REQUIRED",
       "skillCandidates": [
@@ -562,7 +562,7 @@
     {
       "repository": "Dr-starck66/le-harem-prive-fix-images-voix",
       "category": "future",
-      "checkedAt": "2026-12-15T06:42:40.880Z",
+      "checkedAt": "2026-12-21T19:02:21.511Z",
       "publicUrl": "https://github.com/Dr-starck66/le-harem-prive-fix-images-voix",
       "categorySelection": "HEURISTIC_REVIEW_REQUIRED",
       "skillCandidates": [
@@ -630,7 +630,7 @@
     {
       "repository": "Dr-starck66/library",
       "category": "application-building",
-      "checkedAt": "2026-12-15T06:42:40.959Z",
+      "checkedAt": "2026-12-21T19:02:21.510Z",
       "publicUrl": "https://github.com/Dr-starck66/library",
       "categorySelection": "HEURISTIC_REVIEW_REQUIRED",
       "skillCandidates": [
@@ -698,7 +698,7 @@
     {
       "repository": "Dr-starck66/mimic-iii-clinical-database-demo-1-4",
       "category": "scientific-research",
-      "checkedAt": "2026-12-15T06:42:41.160Z",
+      "checkedAt": "2026-12-21T19:02:21.585Z",
       "publicUrl": "https://github.com/Dr-starck66/mimic-iii-clinical-database-demo-1-4",
       "categorySelection": "HEURISTIC_REVIEW_REQUIRED",
       "skillCandidates": [
@@ -766,7 +766,7 @@
     {
       "repository": "Dr-starck66/neuralys-download",
       "category": "future",
-      "checkedAt": "2026-12-15T06:42:41.103Z",
+      "checkedAt": "2026-12-21T19:02:21.616Z",
       "publicUrl": "https://github.com/Dr-starck66/neuralys-download",
       "categorySelection": "HEURISTIC_REVIEW_REQUIRED",
       "skillCandidates": [
@@ -834,7 +834,7 @@
     {
       "repository": "Dr-starck66/Nexus-jailbreack",
       "category": "future",
-      "checkedAt": "2026-12-15T06:42:41.145Z",
+      "checkedAt": "2026-12-21T19:02:21.756Z",
       "publicUrl": "https://github.com/Dr-starck66/Nexus-jailbreack",
       "categorySelection": "HEURISTIC_REVIEW_REQUIRED",
       "skillCandidates": [
@@ -902,7 +902,7 @@
     {
       "repository": "Dr-starck66/opportunityforge",
       "category": "lead-generation",
-      "checkedAt": "2026-12-15T06:42:41.257Z",
+      "checkedAt": "2026-12-21T19:02:21.763Z",
       "publicUrl": "https://github.com/Dr-starck66/opportunityforge",
       "categorySelection": "HEURISTIC_REVIEW_REQUIRED",
       "skillCandidates": [
@@ -970,18 +970,18 @@
     {
       "repository": "Dr-starck66/pantomime-dns-fix",
       "category": "seo-editorial",
-      "checkedAt": "2026-12-15T06:42:41.348Z",
+      "checkedAt": "2026-12-21T19:02:21.835Z",
       "publicUrl": "https://github.com/Dr-starck66/pantomime-dns-fix",
       "categorySelection": "HEURISTIC_REVIEW_REQUIRED",
       "skillCandidates": [
         {
           "name": "seo-audit",
-          "url": "https://skills.sh/anthropics/knowledge-work-plugins/seo-audit",
+          "url": "https://skills.sh/coreyhaines31/marketingskills/seo-audit",
           "verification": "REVIEW_REQUIRED"
         },
         {
-          "name": "seo-audit",
-          "url": "https://skills.sh/coreyhaines31/marketingskills/seo-audit",
+          "name": "ai-seo",
+          "url": "https://skills.sh/coreyhaines31/marketingskills/ai-seo",
           "verification": "REVIEW_REQUIRED"
         }
       ],
@@ -1038,7 +1038,7 @@
     {
       "repository": "Dr-starck66/QuantFlow---Institutional-Python-Trading-System",
       "category": "quant-analysis",
-      "checkedAt": "2026-12-15T06:42:41.426Z",
+      "checkedAt": "2026-12-21T19:02:21.878Z",
       "publicUrl": "https://github.com/Dr-starck66/QuantFlow---Institutional-Python-Trading-System",
       "categorySelection": "HEURISTIC_REVIEW_REQUIRED",
       "skillCandidates": [
@@ -1106,18 +1106,18 @@
     {
       "repository": "Dr-starck66/regen",
       "category": "seo-editorial",
-      "checkedAt": "2026-12-15T06:42:41.470Z",
+      "checkedAt": "2026-12-21T19:02:21.962Z",
       "publicUrl": "https://github.com/Dr-starck66/regen",
       "categorySelection": "HEURISTIC_REVIEW_REQUIRED",
       "skillCandidates": [
         {
           "name": "seo-audit",
-          "url": "https://skills.sh/anthropics/knowledge-work-plugins/seo-audit",
+          "url": "https://skills.sh/coreyhaines31/marketingskills/seo-audit",
           "verification": "REVIEW_REQUIRED"
         },
         {
-          "name": "seo-audit",
-          "url": "https://skills.sh/coreyhaines31/marketingskills/seo-audit",
+          "name": "ai-seo",
+          "url": "https://skills.sh/coreyhaines31/marketingskills/ai-seo",
           "verification": "REVIEW_REQUIRED"
         }
       ],
@@ -1174,18 +1174,18 @@
     {
       "repository": "Dr-starck66/site-1082d3b2",
       "category": "seo-editorial",
-      "checkedAt": "2026-12-15T06:42:41.500Z",
+      "checkedAt": "2026-12-21T19:02:22.038Z",
       "publicUrl": "https://github.com/Dr-starck66/site-1082d3b2",
       "categorySelection": "HEURISTIC_REVIEW_REQUIRED",
       "skillCandidates": [
         {
           "name": "seo-audit",
-          "url": "https://skills.sh/anthropics/knowledge-work-plugins/seo-audit",
+          "url": "https://skills.sh/coreyhaines31/marketingskills/seo-audit",
           "verification": "REVIEW_REQUIRED"
         },
         {
-          "name": "seo-audit",
-          "url": "https://skills.sh/coreyhaines31/marketingskills/seo-audit",
+          "name": "ai-seo",
+          "url": "https://skills.sh/coreyhaines31/marketingskills/ai-seo",
           "verification": "REVIEW_REQUIRED"
         }
       ],
@@ -1242,18 +1242,18 @@
     {
       "repository": "Dr-starck66/site-457f566a",
       "category": "seo-editorial",
-      "checkedAt": "2026-12-15T06:42:41.658Z",
+      "checkedAt": "2026-12-21T19:02:22.122Z",
       "publicUrl": "https://github.com/Dr-starck66/site-457f566a",
       "categorySelection": "HEURISTIC_REVIEW_REQUIRED",
       "skillCandidates": [
         {
           "name": "seo-audit",
-          "url": "https://skills.sh/anthropics/knowledge-work-plugins/seo-audit",
+          "url": "https://skills.sh/coreyhaines31/marketingskills/seo-audit",
           "verification": "REVIEW_REQUIRED"
         },
         {
-          "name": "seo-audit",
-          "url": "https://skills.sh/coreyhaines31/marketingskills/seo-audit",
+          "name": "ai-seo",
+          "url": "https://skills.sh/coreyhaines31/marketingskills/ai-seo",
           "verification": "REVIEW_REQUIRED"
         }
       ],
@@ -1310,7 +1310,7 @@
     {
       "repository": "Dr-starck66/splatforge-platform",
       "category": "application-building",
-      "checkedAt": "2026-12-15T06:42:41.696Z",
+      "checkedAt": "2026-12-21T19:02:22.123Z",
       "publicUrl": "https://github.com/Dr-starck66/splatforge-platform",
       "categorySelection": "HEURISTIC_REVIEW_REQUIRED",
       "skillCandidates": [
@@ -1378,7 +1378,7 @@
     {
       "repository": "Dr-starck66/wayb",
       "category": "future",
-      "checkedAt": "2026-12-15T06:42:41.923Z",
+      "checkedAt": "2026-12-21T19:02:22.426Z",
       "publicUrl": "https://github.com/Dr-starck66/wayb",
       "categorySelection": "HEURISTIC_REVIEW_REQUIRED",
       "skillCandidates": [
@@ -1446,7 +1446,7 @@
     {
       "repository": "Dr-starck66/zip-github",
       "category": "domain-archives",
-      "checkedAt": "2026-12-15T06:42:41.855Z",
+      "checkedAt": "2026-12-21T19:02:22.297Z",
       "publicUrl": "https://github.com/Dr-starck66/zip-github",
       "categorySelection": "HEURISTIC_REVIEW_REQUIRED",
       "skillCandidates": [
@@ -1475,12 +1475,12 @@
         {
           "name": "source-tree",
           "status": "PASS",
-          "evidence": "Git tree SHA 98c9a8b9b442, 926 visible files"
+          "evidence": "Git tree SHA 2fe98ec62b89, 944 visible files"
         },
         {
           "name": "project-files",
           "status": "PASS",
-          "evidence": "926 visible Git files"
+          "evidence": "944 visible Git files"
         },
         {
           "name": "test-files",
