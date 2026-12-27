@@ -1,6 +1,6 @@
 {
   "schema": "universal-skill-intelligence/public-repos-v1",
-  "timestamp": "2026-12-20T13:42:04.147Z",
+  "timestamp": "2026-12-27T14:45:23.749Z",
   "owner": "Dr-starck66",
   "privacy": "Only already public GitHub repositories. No private repo access or repository secrets.",
   "status": "PASS",
@@ -27,6 +27,32 @@
           "url": "https://skills.sh/affaan-m/ecc/browser-qa",
           "status": "UNVERIFIED",
           "score": 33
+        }
+      ],
+      "recommendationStatus": "REVIEW_REQUIRED"
+    },
+    {
+      "repository": "Dr-starck66/astra-proof",
+      "category": "future",
+      "archived": false,
+      "skills": [
+        {
+          "name": "agent-browser",
+          "url": "https://skills.sh/vercel-labs/agent-browser/agent-browser",
+          "status": "CANDIDATE_REVIEW_REQUIRED",
+          "score": 100
+        },
+        {
+          "name": "tdd",
+          "url": "https://skills.sh/mattpocock/skills/tdd",
+          "status": "UNVERIFIED",
+          "score": 35
+        },
+        {
+          "name": "Browser Automation",
+          "url": "https://skills.sh/claude-office-skills/skills/browser-automation",
+          "status": "UNVERIFIED",
+          "score": 30
         }
       ],
       "recommendationStatus": "REVIEW_REQUIRED"
@@ -83,22 +109,22 @@
       "archived": false,
       "skills": [
         {
-          "name": "research",
-          "url": "https://skills.sh/mattpocock/skills/research",
-          "status": "UNVERIFIED",
-          "score": 70
-        },
-        {
           "name": "peer-review",
           "url": "https://skills.sh/k-dense-ai/scientific-agent-skills/peer-review",
-          "status": "UNVERIFIED",
-          "score": 27
+          "status": "CANDIDATE_REVIEW_REQUIRED",
+          "score": 72
         },
         {
           "name": "bgpt-mcp",
           "url": "https://skills.sh/connerlambden/bgpt-mcp/bgpt-mcp",
           "status": "UNVERIFIED",
           "score": 14
+        },
+        {
+          "name": "lamindb",
+          "url": "https://skills.sh/thegovind/claude-scientific-skills/lamindb",
+          "status": "UNVERIFIED",
+          "score": 11
         }
       ],
       "recommendationStatus": "REVIEW_REQUIRED"
@@ -161,22 +187,22 @@
       "archived": false,
       "skills": [
         {
+          "name": "attribution",
+          "url": "https://skills.sh/coreyhaines31/marketingskills/attribution",
+          "status": "CANDIDATE_REVIEW_REQUIRED",
+          "score": 80
+        },
+        {
           "name": "analytics-tracking",
           "url": "https://skills.sh/coreyhaines31/marketingskills/analytics-tracking",
           "status": "UNVERIFIED",
-          "score": 70
+          "score": 35
         },
         {
           "name": "conversion-signal-qa",
           "url": "https://skills.sh/aaron-he-zhu/aaron-marketing-skills/conversion-signal-qa",
           "status": "UNVERIFIED",
           "score": 24
-        },
-        {
-          "name": "performance-marketer",
-          "url": "https://skills.sh/ncklrs/startup-os-skills/performance-marketer",
-          "status": "UNVERIFIED",
-          "score": 19
         }
       ],
       "recommendationStatus": "REVIEW_REQUIRED"
@@ -265,22 +291,22 @@
       "archived": false,
       "skills": [
         {
-          "name": "research",
-          "url": "https://skills.sh/mattpocock/skills/research",
-          "status": "UNVERIFIED",
-          "score": 70
-        },
-        {
           "name": "peer-review",
           "url": "https://skills.sh/k-dense-ai/scientific-agent-skills/peer-review",
-          "status": "UNVERIFIED",
-          "score": 27
+          "status": "CANDIDATE_REVIEW_REQUIRED",
+          "score": 72
         },
         {
           "name": "bgpt-mcp",
           "url": "https://skills.sh/connerlambden/bgpt-mcp/bgpt-mcp",
           "status": "UNVERIFIED",
           "score": 14
+        },
+        {
+          "name": "lamindb",
+          "url": "https://skills.sh/thegovind/claude-scientific-skills/lamindb",
+          "status": "UNVERIFIED",
+          "score": 11
         }
       ],
       "recommendationStatus": "REVIEW_REQUIRED"
@@ -343,22 +369,22 @@
       "archived": false,
       "skills": [
         {
+          "name": "attribution",
+          "url": "https://skills.sh/coreyhaines31/marketingskills/attribution",
+          "status": "CANDIDATE_REVIEW_REQUIRED",
+          "score": 80
+        },
+        {
           "name": "analytics-tracking",
           "url": "https://skills.sh/coreyhaines31/marketingskills/analytics-tracking",
           "status": "UNVERIFIED",
-          "score": 70
+          "score": 35
         },
         {
           "name": "conversion-signal-qa",
           "url": "https://skills.sh/aaron-he-zhu/aaron-marketing-skills/conversion-signal-qa",
           "status": "UNVERIFIED",
           "score": 24
-        },
-        {
-          "name": "performance-marketer",
-          "url": "https://skills.sh/ncklrs/startup-os-skills/performance-marketer",
-          "status": "UNVERIFIED",
-          "score": 19
         }
       ],
       "recommendationStatus": "REVIEW_REQUIRED"
@@ -370,19 +396,19 @@
       "skills": [
         {
           "name": "seo-audit",
-          "url": "https://skills.sh/coreyhaines31/marketingskills/seo-audit",
-          "status": "CANDIDATE_REVIEW_REQUIRED",
-          "score": 80
+          "url": "https://skills.sh/anthropics/knowledge-work-plugins/seo-audit",
+          "status": "UNVERIFIED",
+          "score": 84
         },
         {
-          "name": "ai-seo",
-          "url": "https://skills.sh/coreyhaines31/marketingskills/ai-seo",
+          "name": "seo-audit",
+          "url": "https://skills.sh/coreyhaines31/marketingskills/seo-audit",
           "status": "UNVERIFIED",
           "score": 35
         },
         {
-          "name": "audit-website",
-          "url": "https://skills.sh/squirrelscan/skills/audit-website",
+          "name": "ai-seo",
+          "url": "https://skills.sh/coreyhaines31/marketingskills/ai-seo",
           "status": "UNVERIFIED",
           "score": 35
         }
@@ -422,19 +448,19 @@
       "skills": [
         {
           "name": "seo-audit",
-          "url": "https://skills.sh/coreyhaines31/marketingskills/seo-audit",
-          "status": "CANDIDATE_REVIEW_REQUIRED",
-          "score": 80
+          "url": "https://skills.sh/anthropics/knowledge-work-plugins/seo-audit",
+          "status": "UNVERIFIED",
+          "score": 84
         },
         {
-          "name": "ai-seo",
-          "url": "https://skills.sh/coreyhaines31/marketingskills/ai-seo",
+          "name": "seo-audit",
+          "url": "https://skills.sh/coreyhaines31/marketingskills/seo-audit",
           "status": "UNVERIFIED",
           "score": 35
         },
         {
-          "name": "audit-website",
-          "url": "https://skills.sh/squirrelscan/skills/audit-website",
+          "name": "ai-seo",
+          "url": "https://skills.sh/coreyhaines31/marketingskills/ai-seo",
           "status": "UNVERIFIED",
           "score": 35
         }
@@ -448,19 +474,19 @@
       "skills": [
         {
           "name": "seo-audit",
-          "url": "https://skills.sh/coreyhaines31/marketingskills/seo-audit",
-          "status": "CANDIDATE_REVIEW_REQUIRED",
-          "score": 80
+          "url": "https://skills.sh/anthropics/knowledge-work-plugins/seo-audit",
+          "status": "UNVERIFIED",
+          "score": 84
         },
         {
-          "name": "ai-seo",
-          "url": "https://skills.sh/coreyhaines31/marketingskills/ai-seo",
+          "name": "seo-audit",
+          "url": "https://skills.sh/coreyhaines31/marketingskills/seo-audit",
           "status": "UNVERIFIED",
           "score": 35
         },
         {
-          "name": "audit-website",
-          "url": "https://skills.sh/squirrelscan/skills/audit-website",
+          "name": "ai-seo",
+          "url": "https://skills.sh/coreyhaines31/marketingskills/ai-seo",
           "status": "UNVERIFIED",
           "score": 35
         }
@@ -474,19 +500,19 @@
       "skills": [
         {
           "name": "seo-audit",
-          "url": "https://skills.sh/coreyhaines31/marketingskills/seo-audit",
-          "status": "CANDIDATE_REVIEW_REQUIRED",
-          "score": 80
+          "url": "https://skills.sh/anthropics/knowledge-work-plugins/seo-audit",
+          "status": "UNVERIFIED",
+          "score": 84
         },
         {
-          "name": "ai-seo",
-          "url": "https://skills.sh/coreyhaines31/marketingskills/ai-seo",
+          "name": "seo-audit",
+          "url": "https://skills.sh/coreyhaines31/marketingskills/seo-audit",
           "status": "UNVERIFIED",
           "score": 35
         },
         {
-          "name": "audit-website",
-          "url": "https://skills.sh/squirrelscan/skills/audit-website",
+          "name": "ai-seo",
+          "url": "https://skills.sh/coreyhaines31/marketingskills/ai-seo",
           "status": "UNVERIFIED",
           "score": 35
         }
@@ -567,8 +593,8 @@
     }
   ],
   "summary": {
-    "publicRepositories": 22,
-    "recommendations": 64,
+    "publicRepositories": 23,
+    "recommendations": 67,
     "withoutCandidates": 0
   }
 }
