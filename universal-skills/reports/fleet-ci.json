@@ -1,13 +1,13 @@
 {
   "schema": "universal-skills/fleet-ci-v1",
-  "checkedAt": "2026-12-21T19:51:14.670Z",
+  "checkedAt": "2026-12-28T20:53:31.525Z",
   "status": "PARTIAL",
   "scope": "Actual GitHub Actions step outcomes on current default-branch HEAD; not runtime health, skills adoption or organic traffic",
   "summary": {
-    "checked": 22,
-    "pass": 3,
+    "checked": 24,
+    "pass": 4,
     "fail": 7,
-    "unverified": 12
+    "unverified": 13
   },
   "results": [
     {
@@ -15,6 +15,12 @@
       "status": "UNVERIFIED",
       "reason": "Only generic workflow success; functional proof missing",
       "run": "https://github.com/Dr-starck66/AION-ARC/actions/runs/41902085557"
+    },
+    {
+      "repository": "Dr-starck66/astra-proof",
+      "status": "UNVERIFIED",
+      "reason": "No completed CI on current HEAD",
+      "run": null
     },
     {
       "repository": "Dr-starck66/aureus-x",
@@ -25,8 +31,8 @@
     {
       "repository": "Dr-starck66/betgpt-railway",
       "status": "FAIL",
-      "reason": "Workflow failed on current HEAD: ASTRA Single-Source Release Gate Ω",
-      "run": "https://github.com/Dr-starck66/betgpt-railway/actions/runs/50879640939"
+      "reason": "Workflow failed on current HEAD: BetGPT Ω — Forward Prediction Accuracy (shadow-only)",
+      "run": "https://github.com/Dr-starck66/betgpt-railway/actions/runs/52364478451"
     },
     {
       "repository": "Dr-starck66/bio-mimic-x-discovery-factory",
@@ -38,7 +44,7 @@
       "repository": "Dr-starck66/DeepReasoning-Architecture-",
       "status": "UNVERIFIED",
       "reason": "CI currently running",
-      "run": "https://github.com/Dr-starck66/DeepReasoning-Architecture-/actions/runs/50884897013"
+      "run": "https://github.com/Dr-starck66/DeepReasoning-Architecture-/actions/runs/52383367392"
     },
     {
       "repository": "Dr-starck66/dr--house-diagnostic-ai",
@@ -87,6 +93,12 @@
       "status": "UNVERIFIED",
       "reason": "Only generic workflow success; functional proof missing",
       "run": "https://github.com/Dr-starck66/Nexus-jailbreack/actions/runs/36936834632"
+    },
+    {
+      "repository": "Dr-starck66/nordic-conversation-cards",
+      "status": "PASS",
+      "reason": "3 executable test/build/lint steps passed on current HEAD",
+      "run": "https://github.com/Dr-starck66/nordic-conversation-cards/actions/runs/52130253961"
     },
     {
       "repository": "Dr-starck66/opportunityforge",
@@ -140,7 +152,7 @@
       "repository": "Dr-starck66/zip-github",
       "status": "PASS",
       "reason": "1 executable test/build/lint steps passed on current HEAD",
-      "run": "https://github.com/Dr-starck66/zip-github/actions/runs/50874963016"
+      "run": "https://github.com/Dr-starck66/zip-github/actions/runs/52365046640"
     }
   ]
 }
